@@ -1,0 +1,46 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: php-error-analytics-app
+    volumes:
+      - .:/app:rw
+      - ${HOST_LOG_DIR}:${LOG_DIR}:rw  # 👈 SINGLE MAPPING: host → container
+    environment:
+      - PYTHONUNBUFFERED=1
+      # 🔑 CRITICAL: Gradio 6.x subpath MUST use env var ONLY
+      - GRADIO_ROOT_PATH=/php-error-analytics
+      - GRADIO_SERVER_NAME=0.0.0.0
+      - GRADIO_SERVER_PORT=7860
+      - LOG_FILENAME=${LOG_FILENAME}
+      - LOG_DIR=${LOG_DIR}
+    restart: unless-stopped
+    # 🔑 HEALTH CHECK (Python-based, no curl dependency)
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; r=urllib.request.urlopen('http://localhost:7860/php-error-analytics/', timeout=15); exit(0 if r.getcode() in (200, 301, 302) else 1)"]
+      interval: 20s
+      timeout: 15s
+      retries: 5
+      start_period: 120s  # Critical: Gradio needs time to initialize
+    # 🔑 NETWORKS MUST BE AT SERVICE LEVEL (NOT inside healthcheck!)
+    networks:
+      - analytics-net
+
+  nginx:
+    image: nginx:alpine
+    container_name: php-error-analytics-nginx
+    ports:
+      - "8086:80"
+    volumes:
+      - ./nginx/default.conf:/etc/nginx/conf.d/default.conf:ro
+    depends_on:
+      app:
+        condition: service_healthy  # Wait for app to pass health check
+    restart: unless-stopped
+    networks:
+      - analytics-net
+
+networks:
+  analytics-net:
+    driver: bridge

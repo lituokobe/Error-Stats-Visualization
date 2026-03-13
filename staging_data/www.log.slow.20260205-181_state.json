@@ -1,0 +1,9 @@
+{
+  "/app/logs/www.log.slow.20260205-181": {
+    "last_processed_byte": 11778945,
+    "last_processed_line": 128040,
+    "last_processed_timestamp": "05-Feb-2026 10:00:54",
+    "total_entries_processed": 14015,
+    "updated_at": "2026-03-09T08:58:20.159005"
+  }
+}

@@ -1,0 +1,1874 @@
+{
+  "f3dd4e29e62d7b99323fa0dc7ee8e663": {
+    "pattern_id": "f3dd4e29e62d7b99323fa0dc7ee8e663",
+    "error_name": "getCoordinate_CacheBase.php_line143_f3dd4e",
+    "signature": "getCoordinate() /data/project/kmproject/application/library/PHPExcel/CachedObjectStorage/CacheBase.php:143\nupdateCacheData() /data/project/kmproject/application/library/PHPExcel/Cell.php:106\nnotifyCacheController() /data/project/kmproject/application/library/PHPExcel/Cell.php:960\nsetXfIndex() /data/project/kmproject/application/library/PHPExcel/Style.php:459\napplyFromArray() /data/project/kmproject/application/library/PHPExcel/Style/Alignment.php:215\nsetHorizontal() /data/project/kmproject/application/library/Comm/Tools.php:2417\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Qtadmin/controllers/Order.php:350\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:09.611715",
+    "total_occurrences": 1,
+    "first_seen": "2025-11-19T14:56:28",
+    "last_seen": "2025-11-19T14:56:28"
+  },
+  "c264221dc25c49e29a2d156bac25206f": {
+    "pattern_id": "c264221dc25c49e29a2d156bac25206f",
+    "error_name": "iconv_String.php_line496_c26422",
+    "signature": "iconv() /data/project/kmproject/application/library/PHPExcel/Shared/String.php:496\nConvertEncoding() /data/project/kmproject/application/library/PHPExcel/Shared/String.php:479\nUTF8toBIFF8UnicodeLong() /data/project/kmproject/application/library/PHPExcel/Writer/Excel5/Worksheet.php:760\n_writeLabelSst() /data/project/kmproject/application/library/PHPExcel/Writer/Excel5/Worksheet.php:676\n_writeString() /data/project/kmproject/application/library/PHPExcel/Writer/Excel5/Worksheet.php:450\nclose() /data/project/kmproject/application/library/PHPExcel/Writer/Excel5.php:187\nsave() /data/project/kmproject/application/library/Comm/Tools.php:2450\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Qtadmin/controllers/Order.php:350\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:09.617184",
+    "total_occurrences": 2,
+    "first_seen": "2025-11-19T16:25:56",
+    "last_seen": "2025-12-29T10:09:51"
+  },
+  "174a99c98163ee59a13587ba966c452b": {
+    "pattern_id": "174a99c98163ee59a13587ba966c452b",
+    "error_name": "applyFromArray_Alignment.php_line215_174a99",
+    "signature": "applyFromArray() /data/project/kmproject/application/library/PHPExcel/Style/Alignment.php:215\nsetHorizontal() /data/project/kmproject/application/library/Comm/Tools.php:2417\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Qtadmin/controllers/Order.php:350\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:09.625376",
+    "total_occurrences": 4,
+    "first_seen": "2025-11-20T08:51:29",
+    "last_seen": "2026-01-20T14:16:47"
+  },
+  "dc4690c8370a6535f5a4b369cea2c8b6": {
+    "pattern_id": "dc4690c8370a6535f5a4b369cea2c8b6",
+    "error_name": "md5_Color.php_line425_dc4690",
+    "signature": "md5() /data/project/kmproject/application/library/PHPExcel/Style/Color.php:425\ngetHashCode() /data/project/kmproject/application/library/PHPExcel/Style/Font.php:527\ngetHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:637\ngetHashCode() /data/project/kmproject/application/library/PHPExcel.php:901\ngetCellXfByHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:425\napplyFromArray() /data/project/kmproject/application/library/PHPExcel/Style/Alignment.php:215\nsetHorizontal() /data/project/kmproject/application/library/Comm/Tools.php:2417\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Qtadmin/controllers/Order.php:350\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:09.631779",
+    "total_occurrences": 1,
+    "first_seen": "2025-11-20T08:52:23",
+    "last_seen": "2025-11-20T08:52:23"
+  },
+  "36336aa1a14feafecbbd3fdd9234dae9": {
+    "pattern_id": "36336aa1a14feafecbbd3fdd9234dae9",
+    "error_name": "md5_Color.php_line425_36336a",
+    "signature": "md5() /data/project/kmproject/application/library/PHPExcel/Style/Color.php:425\ngetHashCode() /data/project/kmproject/application/library/PHPExcel/Style/Fill.php:315\ngetHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:636\ngetHashCode() /data/project/kmproject/application/library/PHPExcel.php:901\ngetCellXfByHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:425\napplyFromArray() /data/project/kmproject/application/library/PHPExcel/Style/Alignment.php:215\nsetHorizontal() /data/project/kmproject/application/library/Comm/Tools.php:2417\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Admin/controllers/Order.php:641\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:09.640100",
+    "total_occurrences": 2,
+    "first_seen": "2025-11-20T09:34:28",
+    "last_seen": "2025-11-27T09:50:02"
+  },
+  "2446d8071336a62a2c4919eac211942e": {
+    "pattern_id": "2446d8071336a62a2c4919eac211942e",
+    "error_name": "query_Db.php_line72_2446d8",
+    "signature": "query() /data/project/kmproject/application/library/Comm/Db.php:72\nquery() /data/project/kmproject/application/library/Comm/Db.php:99\ngetAll() /data/project/kmproject/application/library/Abstract/M.php:983\nfindAll() /data/project/kmproject/application/models/Business/Order/OrderBusiness.php:4486\ngetTelcount() /data/project/kmproject/application/models/Business/Order/OrderBusiness.php:4414\ngetSighnum() /data/project/kmproject/application/models/Business/Order/OrderBusiness.php:955\ngetAreaManageListQt() /data/project/kmproject/application/modules/Qtadmin/controllers/Order.php:327\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:09.646214",
+    "total_occurrences": 3,
+    "first_seen": "2025-11-20T09:56:24",
+    "last_seen": "2026-01-09T14:12:49"
+  },
+  "7259be74d5640790dd88e7c3e520d624": {
+    "pattern_id": "7259be74d5640790dd88e7c3e520d624",
+    "error_name": "query_Db.php_line72_7259be",
+    "signature": "query() /data/project/kmproject/application/library/Comm/Db.php:72\nquery() /data/project/kmproject/application/library/Comm/Db.php:99\ngetAll() /data/project/kmproject/application/library/Abstract/M.php:1030\ngroup_by_count_all_results() /data/project/kmproject/application/models/Server/Trait/Model/ModelQuery.php:295\ngetBaseData() /data/project/kmproject/application/models/Server/Business/Sem/CustomReportBusiness.php:373\ngetAdMaterialReportList() /data/project/kmproject/application/modules/Admin/controllers/Customreport.php:114\nadMaterialReportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:09.652792",
+    "total_occurrences": 7,
+    "first_seen": "2025-11-20T09:57:08",
+    "last_seen": "2025-11-26T09:51:07"
+  },
+  "d27b984d77a05d70aab0ee2963976dac": {
+    "pattern_id": "d27b984d77a05d70aab0ee2963976dac",
+    "error_name": "getRaw_File.php_line137_d27b98",
+    "signature": "getRaw() /data/project/crm-think-admin/vendor/topthink/framework/src/think/cache/driver/File.php:137\nget() /data/project/crm-think-admin/vendor/topthink/framework/src/think/cache/Driver.php:116\npush() /data/project/crm-think-admin/vendor/topthink/framework/src/think/cache/Driver.php:142\nappend() /data/project/crm-think-admin/vendor/topthink/framework/src/think/cache/TagSet.php:73\nappend() /data/project/crm-think-admin/vendor/topthink/framework/src/think/cache/TagSet.php:56\nset() /data/project/crm-think-admin/vendor/xiaodi/think-jwt/src/Service/Manager.php:150\nsetCache() /data/project/crm-think-admin/vendor/xiaodi/think-jwt/src/Service/Manager.php:77\npushBlacklist() /data/project/crm-think-admin/vendor/xiaodi/think-jwt/src/Service/Manager.php:127\ndestroyToken() /data/project/crm-think-admin/app/admin/controller/Auth.php:34\nlogin() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Container.php:343\ninvokeArgs() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Container.php:343\ninvokeReflectMethod() /data/project/crm-think-admin/vendor/topthink/framework/src/think/route/dispatch/Controller.php:110\nthink\\route\\dispatch\\{closure}() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Pipeline.php:59\nthink\\{closure}() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Pipeline.php:66\nthen() /data/project/crm-think-admin/vendor/topthink/framework/src/think/route/dispatch/Controller.php:113\nexec() /data/project/crm-think-admin/vendor/topthink/framework/src/think/route/Dispatch.php:89\nrun() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Route.php:772\nthink\\{closure}() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Pipeline.php:59\nthink\\{closure}() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Pipeline.php:66\nthen() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Route.php:773",
+    "created_at": "2026-03-09T08:59:09.659421",
+    "total_occurrences": 1,
+    "first_seen": "2025-11-20T10:19:20",
+    "last_seen": "2025-11-20T10:19:20"
+  },
+  "d538abcf4560081efcb9b86b51bd665b": {
+    "pattern_id": "d538abcf4560081efcb9b86b51bd665b",
+    "error_name": "getCacheData_Worksheet.php_line1202_d538ab",
+    "signature": "getCacheData() /data/project/kmproject/application/library/PHPExcel/Worksheet.php:1202\ngetCellByColumnAndRow() /data/project/kmproject/application/library/PHPExcel/Style.php:412\napplyFromArray() /data/project/kmproject/application/library/PHPExcel/Style/Alignment.php:215\nsetHorizontal() /data/project/kmproject/application/library/Comm/Tools.php:2417\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Admin/controllers/Order.php:641\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:09.665941",
+    "total_occurrences": 1,
+    "first_seen": "2025-11-20T12:43:53",
+    "last_seen": "2025-11-20T12:43:53"
+  },
+  "d65df75b7cadfc4b1a1c5301907733dd": {
+    "pattern_id": "d65df75b7cadfc4b1a1c5301907733dd",
+    "error_name": "iconv_String.php_line496_d65df7",
+    "signature": "iconv() /data/project/kmproject/application/library/PHPExcel/Shared/String.php:496\nConvertEncoding() /data/project/kmproject/application/library/PHPExcel/Shared/String.php:479\nUTF8toBIFF8UnicodeLong() /data/project/kmproject/application/library/PHPExcel/Writer/Excel5/Worksheet.php:760\n_writeLabelSst() /data/project/kmproject/application/library/PHPExcel/Writer/Excel5/Worksheet.php:676\n_writeString() /data/project/kmproject/application/library/PHPExcel/Writer/Excel5/Worksheet.php:450\nclose() /data/project/kmproject/application/library/PHPExcel/Writer/Excel5.php:187\nsave() /data/project/kmproject/application/library/Comm/Tools.php:2450\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Admin/controllers/Order.php:641\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:09.673961",
+    "total_occurrences": 1,
+    "first_seen": "2025-11-20T12:43:56",
+    "last_seen": "2025-11-20T12:43:56"
+  },
+  "84ccb2d982ab38bdea510028d63f2715": {
+    "pattern_id": "84ccb2d982ab38bdea510028d63f2715",
+    "error_name": "array_values_OrderComBusiness.php_line67_84ccb2",
+    "signature": "array_values() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:67\nexportData() /data/project/kmproject/application/modules/Qtadmin/controllers/Order.php:350\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:09.680543",
+    "total_occurrences": 1,
+    "first_seen": "2025-11-20T15:23:21",
+    "last_seen": "2025-11-20T15:23:21"
+  },
+  "89600e687fc6c170e5c0ba2611e4820a": {
+    "pattern_id": "89600e687fc6c170e5c0ba2611e4820a",
+    "error_name": "md5_Border.php_line290_89600e",
+    "signature": "md5() /data/project/kmproject/application/library/PHPExcel/Style/Border.php:290\ngetHashCode() /data/project/kmproject/application/library/PHPExcel/Style/Borders.php:414\ngetHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:638\ngetHashCode() /data/project/kmproject/application/library/PHPExcel.php:901\ngetCellXfByHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:425\napplyFromArray() /data/project/kmproject/application/library/PHPExcel/Style/Alignment.php:215\nsetHorizontal() /data/project/kmproject/application/library/Comm/Tools.php:2417\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Admin/controllers/Order.php:641\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:09.688117",
+    "total_occurrences": 1,
+    "first_seen": "2025-11-20T15:34:56",
+    "last_seen": "2025-11-20T15:34:56"
+  },
+  "7d461aeb736e6bb7fe23b5d6cee7c7f7": {
+    "pattern_id": "7d461aeb736e6bb7fe23b5d6cee7c7f7",
+    "error_name": "get_object_vars_Supervisor.php_line123_7d461a",
+    "signature": "get_object_vars() /data/project/kmproject/application/library/PHPExcel/Style/Supervisor.php:123\n__clone() unknown:0\n???() /data/project/kmproject/application/library/PHPExcel/Style/Supervisor.php:126\n__clone() unknown:0\n???() /data/project/kmproject/application/library/PHPExcel/Style/Supervisor.php:126\n__clone() unknown:0\n???() /data/project/kmproject/application/library/PHPExcel/Style.php:422\napplyFromArray() /data/project/kmproject/application/library/PHPExcel/Style/Alignment.php:215\nsetHorizontal() /data/project/kmproject/application/library/Comm/Tools.php:2417\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Qtadmin/controllers/Order.php:350\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:09.695081",
+    "total_occurrences": 1,
+    "first_seen": "2025-11-20T16:06:11",
+    "last_seen": "2025-11-20T16:06:11"
+  },
+  "4501a6017e5a7a7f43f1feabf0c8998b": {
+    "pattern_id": "4501a6017e5a7a7f43f1feabf0c8998b",
+    "error_name": "get_object_vars_Supervisor.php_line123_4501a6",
+    "signature": "get_object_vars() /data/project/kmproject/application/library/PHPExcel/Style/Supervisor.php:123\n__clone() unknown:0\n???() /data/project/kmproject/application/library/PHPExcel/Style/Supervisor.php:126\n__clone() unknown:0\n???() /data/project/kmproject/application/library/PHPExcel/Style.php:422\napplyFromArray() /data/project/kmproject/application/library/PHPExcel/Style/Alignment.php:215\nsetHorizontal() /data/project/kmproject/application/library/Comm/Tools.php:2417\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Qtadmin/controllers/Order.php:350\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:09.702327",
+    "total_occurrences": 2,
+    "first_seen": "2025-11-20T16:06:14",
+    "last_seen": "2026-01-24T08:06:18"
+  },
+  "34cb9cacae361a5478a230aaa9101fa1": {
+    "pattern_id": "34cb9cacae361a5478a230aaa9101fa1",
+    "error_name": "md5_Font.php_line528_34cb9c",
+    "signature": "md5() /data/project/kmproject/application/library/PHPExcel/Style/Font.php:528\ngetHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:637\ngetHashCode() /data/project/kmproject/application/library/PHPExcel.php:901\ngetCellXfByHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:425\napplyFromArray() /data/project/kmproject/application/library/PHPExcel/Style/Alignment.php:215\nsetHorizontal() /data/project/kmproject/application/library/Comm/Tools.php:2417\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Admin/controllers/Order.php:641\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:09.709220",
+    "total_occurrences": 1,
+    "first_seen": "2025-11-20T16:34:54",
+    "last_seen": "2025-11-20T16:34:54"
+  },
+  "9c9797a2ef8029591b146083350778f8": {
+    "pattern_id": "9c9797a2ef8029591b146083350778f8",
+    "error_name": "query_Db.php_line72_9c9797",
+    "signature": "query() /data/project/kmproject/application/library/Comm/Db.php:72\nquery() /data/project/kmproject/application/library/Comm/Db.php:99\ngetAll() /data/project/kmproject/application/library/Abstract/M.php:983\nfindAll() /data/project/kmproject/application/models/Business/Sms/ShortMessageBusiness.php:399\ngetMemFirstNameByMobile() /data/project/kmproject/application/models/Business/Sms/ShortMessageBusiness.php:188\nmultipleSend() /data/project/kmproject/application/modules/Admin/controllers/Sms.php:156\nmultiAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:09.716636",
+    "total_occurrences": 2,
+    "first_seen": "2025-11-20T16:39:38",
+    "last_seen": "2026-01-22T17:31:39"
+  },
+  "beff878e182776cd9e9a6eb35046a15f": {
+    "pattern_id": "beff878e182776cd9e9a6eb35046a15f",
+    "error_name": "query_Db.php_line72_beff87",
+    "signature": "query() /data/project/kmproject/application/library/Comm/Db.php:72\nquery() /data/project/kmproject/application/library/Comm/Db.php:99\ngetAll() /data/project/kmproject/application/library/Abstract/M.php:983\nfindAll() /data/project/kmproject/application/models/Business/Sem/AccountBusiness.php:370\ngetAccount() /data/project/kmproject/application/models/Business/Sem/AccountBusiness.php:152\nAccountSave() /data/project/kmproject/application/models/Business/SemApi/Todayhead/TtAPICoreBusiness.php:451\nupAccessToken() /data/project/kmproject/application/models/Business/SemApi/Todayhead/TtAPICoreBusiness.php:96\ngetAccessToken() /data/project/kmproject/application/models/Business/SemApi/Todayhead/TtAdvertiserBusiness.php:37\naccessToken() /data/project/kmproject/application/models/Business/Sem/OauthBusiness.php:62\naccessToken() /data/project/kmproject/application/modules/Lzadmin/controllers/Tgclient.php:3669\ngetTodayAccTokenAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:09.725101",
+    "total_occurrences": 3,
+    "first_seen": "2025-11-20T17:19:00",
+    "last_seen": "2025-11-27T16:23:46"
+  },
+  "ad1185df1b38a61729005621980eb3a9": {
+    "pattern_id": "ad1185df1b38a61729005621980eb3a9",
+    "error_name": "fetch_assoc_Db.php_line101_ad1185",
+    "signature": "fetch_assoc() /data/project/kmproject/application/library/Comm/Db.php:101\ngetAll() /data/project/kmproject/application/library/Abstract/M.php:983\nfindAll() /data/project/kmproject/application/models/Business/Sem/AccountBusiness.php:369\ngetAccount() /data/project/kmproject/application/models/Business/Sem/AccountBusiness.php:152\nAccountSave() /data/project/kmproject/application/models/Business/SemApi/Todayhead/TtAPICoreBusiness.php:451\nupAccessToken() /data/project/kmproject/application/models/Business/SemApi/Todayhead/TtAPICoreBusiness.php:96\ngetAccessToken() /data/project/kmproject/application/models/Business/SemApi/Todayhead/TtAdvertiserBusiness.php:37\naccessToken() /data/project/kmproject/application/models/Business/Sem/OauthBusiness.php:62\naccessToken() /data/project/kmproject/application/modules/Lzadmin/controllers/Tgclient.php:3669\ngetTodayAccTokenAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:09.732971",
+    "total_occurrences": 1,
+    "first_seen": "2025-11-20T17:21:30",
+    "last_seen": "2025-11-20T17:21:30"
+  },
+  "823ec22090209a1b7edd266839e3364f": {
+    "pattern_id": "823ec22090209a1b7edd266839e3364f",
+    "error_name": "curl_exec_TtAPICoreBusiness.php_line332_823ec2",
+    "signature": "curl_exec() /data/project/kmproject/application/models/Business/SemApi/Todayhead/TtAPICoreBusiness.php:332\nexecuteCurl() /data/project/kmproject/application/models/Business/SemApi/Todayhead/TtAPICoreBusiness.php:208\nttExecute() /data/project/kmproject/application/models/Business/SemApi/Todayhead/TtReportBusiness.php:104\ngetUpgradedReport() /data/project/kmproject/application/models/Business/SemApi/Todayhead/TtReportBusiness.php:176\ngetLocalAccountReport() /data/project/kmproject/application/models/Business/SemApi/Todayhead/TtReportBusiness.php:55\ngetTodayReport() /data/project/kmproject/application/models/Business/SemApi/Todayhead/TodayheadBusiness.php:2128\ngetAccCostTotal() /data/project/kmproject/application/models/Business/Sem/ApiBusiness.php:3978\ngetAccCostList() /data/project/kmproject/application/modules/Lzadmin/controllers/Tgclient.php:3629\naccCostAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:09.740327",
+    "total_occurrences": 1,
+    "first_seen": "2025-11-21T08:52:36",
+    "last_seen": "2025-11-21T08:52:36"
+  },
+  "50ea5c29705f18084c4657f292d5d2cb": {
+    "pattern_id": "50ea5c29705f18084c4657f292d5d2cb",
+    "error_name": "query_Db.php_line72_50ea5c",
+    "signature": "query() /data/project/kmproject/application/library/Comm/Db.php:72\nquery() /data/project/kmproject/application/library/Comm/Db.php:99\ngetAll() /data/project/kmproject/application/library/Abstract/M.php:983\nfindAll() /data/project/kmproject/application/models/Mod/SemAccount.php:18\ngetAllOkAccountMod() /data/project/kmproject/application/models/Business/Sem/AccountBusiness.php:36\ngetAllOkAccount() /data/project/kmproject/application/models/Business/Cache/SemAccountBusiness.php:56\n_DiscSet() /data/project/kmproject/application/models/Business/Sem/AccountBusiness.php:203\nAccountSave() /data/project/kmproject/application/models/Business/SemApi/Todayhead/TtAPICoreBusiness.php:451\nupAccessToken() /data/project/kmproject/application/models/Business/SemApi/Todayhead/TtAPICoreBusiness.php:96\ngetAccessToken() /data/project/kmproject/application/models/Business/SemApi/Todayhead/TtAdvertiserBusiness.php:37\naccessToken() /data/project/kmproject/application/models/Business/Sem/OauthBusiness.php:62\naccessToken() /data/project/kmproject/application/modules/Lzadmin/controllers/Tgclient.php:3669\ngetTodayAccTokenAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:09.748018",
+    "total_occurrences": 1,
+    "first_seen": "2025-11-21T09:02:32",
+    "last_seen": "2025-11-21T09:02:32"
+  },
+  "1dacdc0a1e158d21228b1bed9baf18f8": {
+    "pattern_id": "1dacdc0a1e158d21228b1bed9baf18f8",
+    "error_name": "getCellByColumnAndRow_Style.php_line412_1dacdc",
+    "signature": "getCellByColumnAndRow() /data/project/kmproject/application/library/PHPExcel/Style.php:412\napplyFromArray() /data/project/kmproject/application/library/PHPExcel/Style/Alignment.php:215\nsetHorizontal() /data/project/kmproject/application/library/Comm/Tools.php:2417\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Admin/controllers/Order.php:641\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:09.754691",
+    "total_occurrences": 1,
+    "first_seen": "2025-11-21T11:21:40",
+    "last_seen": "2025-11-21T11:21:40"
+  },
+  "ed6c3f0b2425afd111195f72ae8c7357": {
+    "pattern_id": "ed6c3f0b2425afd111195f72ae8c7357",
+    "error_name": "iconv_String.php_line386_ed6c3f",
+    "signature": "iconv() /data/project/kmproject/application/library/PHPExcel/Shared/String.php:386\nSanitizeUTF8() /data/project/kmproject/application/library/PHPExcel/Cell/DefaultValueBinder.php:59\nbindValue() /data/project/kmproject/application/library/PHPExcel/Cell.php:218\nsetValue() /data/project/kmproject/application/library/PHPExcel/Worksheet.php:1095\nsetCellValue() /data/project/kmproject/application/library/Comm/Tools.php:2416\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Admin/controllers/Order.php:641\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:09.762111",
+    "total_occurrences": 3,
+    "first_seen": "2025-11-21T11:21:44",
+    "last_seen": "2025-12-06T19:24:55"
+  },
+  "c7b6d5be819dd8a3bf9fe12c25f9b474": {
+    "pattern_id": "c7b6d5be819dd8a3bf9fe12c25f9b474",
+    "error_name": "get_object_vars_Supervisor.php_line123_c7b6d5",
+    "signature": "get_object_vars() /data/project/kmproject/application/library/PHPExcel/Style/Supervisor.php:123\n__clone() unknown:0\n???() /data/project/kmproject/application/library/PHPExcel/Style/Supervisor.php:126\n__clone() unknown:0\n???() /data/project/kmproject/application/library/PHPExcel/Style/Supervisor.php:126\n__clone() unknown:0\n???() /data/project/kmproject/application/library/PHPExcel/Style.php:422\napplyFromArray() /data/project/kmproject/application/library/PHPExcel/Style/Alignment.php:215\nsetHorizontal() /data/project/kmproject/application/library/Comm/Tools.php:2417\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Admin/controllers/Order.php:641\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:09.769824",
+    "total_occurrences": 3,
+    "first_seen": "2025-11-21T12:55:41",
+    "last_seen": "2026-01-01T17:33:25"
+  },
+  "76cc2d6d16f5a3c30db42cf721ee8cbf": {
+    "pattern_id": "76cc2d6d16f5a3c30db42cf721ee8cbf",
+    "error_name": "applyFromArray_Alignment.php_line215_76cc2d",
+    "signature": "applyFromArray() /data/project/kmproject/application/library/PHPExcel/Style/Alignment.php:215\nsetHorizontal() /data/project/kmproject/application/library/Comm/Tools.php:2417\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Admin/controllers/Order.php:641\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:09.777367",
+    "total_occurrences": 1,
+    "first_seen": "2025-11-21T14:08:30",
+    "last_seen": "2025-11-21T14:08:30"
+  },
+  "83e2095c5b609467a58279dff2b7d202": {
+    "pattern_id": "83e2095c5b609467a58279dff2b7d202",
+    "error_name": "md5_Fill.php_line317_83e209",
+    "signature": "md5() /data/project/kmproject/application/library/PHPExcel/Style/Fill.php:317\ngetHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:636\ngetHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:425\napplyFromArray() /data/project/kmproject/application/library/PHPExcel/Style/Alignment.php:215\nsetHorizontal() /data/project/kmproject/application/library/Comm/Tools.php:2417\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Admin/controllers/Order.php:641\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:09.785497",
+    "total_occurrences": 1,
+    "first_seen": "2025-11-21T23:08:26",
+    "last_seen": "2025-11-21T23:08:26"
+  },
+  "9ee4930d3a4a494b63490d6ba57c603e": {
+    "pattern_id": "9ee4930d3a4a494b63490d6ba57c603e",
+    "error_name": "get_object_vars_Supervisor.php_line123_9ee493",
+    "signature": "get_object_vars() /data/project/kmproject/application/library/PHPExcel/Style/Supervisor.php:123\n__clone() unknown:0\n???() /data/project/kmproject/application/library/PHPExcel/Style/Supervisor.php:126\n__clone() unknown:0\n???() /data/project/kmproject/application/library/PHPExcel/Style.php:422\napplyFromArray() /data/project/kmproject/application/library/PHPExcel/Style/Alignment.php:215\nsetHorizontal() /data/project/kmproject/application/library/Comm/Tools.php:2417\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Admin/controllers/Order.php:641\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:09.793079",
+    "total_occurrences": 5,
+    "first_seen": "2025-11-21T23:08:29",
+    "last_seen": "2026-01-29T00:31:52"
+  },
+  "3add6ad57a022eb950a24bc101b12061": {
+    "pattern_id": "3add6ad57a022eb950a24bc101b12061",
+    "error_name": "stringFromColumnIndex_Worksheet.php_line1198_3add6a",
+    "signature": "stringFromColumnIndex() /data/project/kmproject/application/library/PHPExcel/Worksheet.php:1198\ngetCellByColumnAndRow() /data/project/kmproject/application/library/PHPExcel/Style.php:412\napplyFromArray() /data/project/kmproject/application/library/PHPExcel/Style/Alignment.php:215\nsetHorizontal() /data/project/kmproject/application/library/Comm/Tools.php:2417\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Admin/controllers/Order.php:641\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:09.802693",
+    "total_occurrences": 1,
+    "first_seen": "2025-11-21T23:37:26",
+    "last_seen": "2025-11-21T23:37:26"
+  },
+  "dcc64f0c30e8a2213b52e5ab0ee0aa19": {
+    "pattern_id": "dcc64f0c30e8a2213b52e5ab0ee0aa19",
+    "error_name": "file_get_contents_Manager.php_line176_dcc64f",
+    "signature": "file_get_contents() /data/project/crm-think-admin/vendor/xiaodi/think-jwt/src/Service/Manager.php:176\ndecodeFileCache() /data/project/crm-think-admin/vendor/xiaodi/think-jwt/src/Service/Manager.php:121\ndestroyToken() /data/project/crm-think-admin/app/admin/controller/Auth.php:34\nlogin() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Container.php:343\ninvokeArgs() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Container.php:343\ninvokeReflectMethod() /data/project/crm-think-admin/vendor/topthink/framework/src/think/route/dispatch/Controller.php:110\nthink\\route\\dispatch\\{closure}() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Pipeline.php:59\nthink\\{closure}() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Pipeline.php:66\nthen() /data/project/crm-think-admin/vendor/topthink/framework/src/think/route/dispatch/Controller.php:113\nexec() /data/project/crm-think-admin/vendor/topthink/framework/src/think/route/Dispatch.php:89\nrun() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Route.php:772\nthink\\{closure}() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Pipeline.php:59\nthink\\{closure}() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Pipeline.php:66\nthen() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Route.php:773\ndispatch() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Http.php:216\ndispatchToRoute() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Http.php:206\nthink\\{closure}() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Pipeline.php:59\nthink\\{closure}() /data/project/crm-think-admin/vendor/topthink/think-multi-app/src/MultiApp.php:71\nthink\\app\\{closure}() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Pipeline.php:59\nthink\\{closure}() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Pipeline.php:66",
+    "created_at": "2026-03-09T08:59:09.809899",
+    "total_occurrences": 11,
+    "first_seen": "2025-11-24T13:17:06",
+    "last_seen": "2026-02-04T08:47:56"
+  },
+  "b0277f7f4572dd37ce079ed02180d140": {
+    "pattern_id": "b0277f7f4572dd37ce079ed02180d140",
+    "error_name": "md5_Color.php_line425_b0277f",
+    "signature": "md5() /data/project/kmproject/application/library/PHPExcel/Style/Color.php:425\ngetHashCode() /data/project/kmproject/application/library/PHPExcel/Style/Border.php:289\ngetHashCode() /data/project/kmproject/application/library/PHPExcel/Style/Borders.php:416\ngetHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:638\ngetHashCode() /data/project/kmproject/application/library/PHPExcel.php:901\ngetCellXfByHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:425\napplyFromArray() /data/project/kmproject/application/library/PHPExcel/Style/Alignment.php:215\nsetHorizontal() /data/project/kmproject/application/library/Comm/Tools.php:2417\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Admin/controllers/Order.php:641\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:09.818057",
+    "total_occurrences": 1,
+    "first_seen": "2025-11-25T09:28:40",
+    "last_seen": "2025-11-25T09:28:40"
+  },
+  "9985c6fb0dd65a86475042223792382d": {
+    "pattern_id": "9985c6fb0dd65a86475042223792382d",
+    "error_name": "error_9985c6fb_9985c6",
+    "signature": "???() /data/project/kmproject/application/library/PHPExcel/Style/Supervisor.php:126\n__clone() unknown:0\n???() /data/project/kmproject/application/library/PHPExcel/Style/Supervisor.php:126\n__clone() unknown:0\n???() /data/project/kmproject/application/library/PHPExcel/Style.php:422\napplyFromArray() /data/project/kmproject/application/library/PHPExcel/Style/Alignment.php:215\nsetHorizontal() /data/project/kmproject/application/library/Comm/Tools.php:2417\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Admin/controllers/Order.php:641\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:09.827662",
+    "total_occurrences": 2,
+    "first_seen": "2025-11-25T14:37:35",
+    "last_seen": "2025-11-25T14:37:39"
+  },
+  "c4d744e6db8c175a7dd412699f5cbe53": {
+    "pattern_id": "c4d744e6db8c175a7dd412699f5cbe53",
+    "error_name": "getHashCode_Fill.php_line316_c4d744",
+    "signature": "getHashCode() /data/project/kmproject/application/library/PHPExcel/Style/Fill.php:316\ngetHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:636\ngetHashCode() /data/project/kmproject/application/library/PHPExcel.php:901\ngetCellXfByHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:425\napplyFromArray() /data/project/kmproject/application/library/PHPExcel/Style/Alignment.php:215\nsetHorizontal() /data/project/kmproject/application/library/Comm/Tools.php:2417\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Admin/controllers/Order.php:641\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:09.836166",
+    "total_occurrences": 1,
+    "first_seen": "2025-11-25T14:37:37",
+    "last_seen": "2025-11-25T14:37:37"
+  },
+  "fd3dc5dba5509f60ce549e5ebb14c775": {
+    "pattern_id": "fd3dc5dba5509f60ce549e5ebb14c775",
+    "error_name": "curl_exec_TtAPICoreBusiness.php_line332_fd3dc5",
+    "signature": "curl_exec() /data/project/kmproject/application/models/Business/SemApi/Todayhead/TtAPICoreBusiness.php:332\nexecuteCurl() /data/project/kmproject/application/models/Business/SemApi/Todayhead/TtAPICoreBusiness.php:416\ngetAccessUser() /data/project/kmproject/application/models/Business/SemApi/Todayhead/TtAPICoreBusiness.php:435\nupAccessToken() /data/project/kmproject/application/models/Business/SemApi/Todayhead/TtAPICoreBusiness.php:96\ngetAccessToken() /data/project/kmproject/application/models/Business/SemApi/Todayhead/TtAdvertiserBusiness.php:37\naccessToken() /data/project/kmproject/application/models/Business/Sem/OauthBusiness.php:62\naccessToken() /data/project/kmproject/application/modules/Lzadmin/controllers/Tgclient.php:3669\ngetTodayAccTokenAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:09.844892",
+    "total_occurrences": 1,
+    "first_seen": "2025-11-25T16:32:43",
+    "last_seen": "2025-11-25T16:32:43"
+  },
+  "8ed109d6ad344d66e2cebd2e5da9d96d": {
+    "pattern_id": "8ed109d6ad344d66e2cebd2e5da9d96d",
+    "error_name": "getHashCode_Borders.php_line416_8ed109",
+    "signature": "getHashCode() /data/project/kmproject/application/library/PHPExcel/Style/Borders.php:416\ngetHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:638\ngetHashCode() /data/project/kmproject/application/library/PHPExcel.php:901\ngetCellXfByHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:425\napplyFromArray() /data/project/kmproject/application/library/PHPExcel/Style/Alignment.php:215\nsetHorizontal() /data/project/kmproject/application/library/Comm/Tools.php:2417\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Admin/controllers/Order.php:641\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:09.853015",
+    "total_occurrences": 1,
+    "first_seen": "2025-11-25T19:09:46",
+    "last_seen": "2025-11-25T19:09:46"
+  },
+  "74bc473081c6b18549b5d7f29ac66a41": {
+    "pattern_id": "74bc473081c6b18549b5d7f29ac66a41",
+    "error_name": "md5_Color.php_line425_74bc47",
+    "signature": "md5() /data/project/kmproject/application/library/PHPExcel/Style/Color.php:425\ngetHashCode() /data/project/kmproject/application/library/PHPExcel/Style/Font.php:527\ngetHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:637\ngetHashCode() /data/project/kmproject/application/library/PHPExcel.php:901\ngetCellXfByHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:425\napplyFromArray() /data/project/kmproject/application/library/PHPExcel/Style/Alignment.php:215\nsetHorizontal() /data/project/kmproject/application/library/Comm/Tools.php:2417\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Admin/controllers/Order.php:641\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:09.862915",
+    "total_occurrences": 1,
+    "first_seen": "2025-11-25T19:09:49",
+    "last_seen": "2025-11-25T19:09:49"
+  },
+  "f4ba4529aaef40565a313e62ff5fceef": {
+    "pattern_id": "f4ba4529aaef40565a313e62ff5fceef",
+    "error_name": "md5_Color.php_line425_f4ba45",
+    "signature": "md5() /data/project/kmproject/application/library/PHPExcel/Style/Color.php:425\ngetHashCode() /data/project/kmproject/application/library/PHPExcel/Style/Fill.php:316\ngetHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:636\ngetHashCode() /data/project/kmproject/application/library/PHPExcel.php:901\ngetCellXfByHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:425\napplyFromArray() /data/project/kmproject/application/library/PHPExcel/Style/Alignment.php:215\nsetHorizontal() /data/project/kmproject/application/library/Comm/Tools.php:2417\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Admin/controllers/Order.php:641\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:09.873157",
+    "total_occurrences": 1,
+    "first_seen": "2025-11-25T19:09:50",
+    "last_seen": "2025-11-25T19:09:50"
+  },
+  "c7c92558576d562db1cbb25837c58d7d": {
+    "pattern_id": "c7c92558576d562db1cbb25837c58d7d",
+    "error_name": "md5_Border.php_line290_c7c925",
+    "signature": "md5() /data/project/kmproject/application/library/PHPExcel/Style/Border.php:290\ngetHashCode() /data/project/kmproject/application/library/PHPExcel/Style/Borders.php:416\ngetHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:638\ngetHashCode() /data/project/kmproject/application/library/PHPExcel.php:901\ngetCellXfByHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:425\napplyFromArray() /data/project/kmproject/application/library/PHPExcel/Style/Alignment.php:215\nsetHorizontal() /data/project/kmproject/application/library/Comm/Tools.php:2417\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Admin/controllers/Order.php:641\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:09.883947",
+    "total_occurrences": 1,
+    "first_seen": "2025-11-25T20:09:48",
+    "last_seen": "2025-11-25T20:09:48"
+  },
+  "262aa9704141c8787949f122c11f58ab": {
+    "pattern_id": "262aa9704141c8787949f122c11f58ab",
+    "error_name": "query_Db.php_line72_262aa9",
+    "signature": "query() /data/project/kmproject/application/library/Comm/Db.php:72\nquery() /data/project/kmproject/application/library/Comm/Db.php:99\ngetAll() /data/project/kmproject/application/library/Abstract/M.php:983\nfindAll() /data/project/kmproject/application/models/Server/Trait/Model/ModelQuery.php:297\ngetBaseData() /data/project/kmproject/application/models/Server/Business/Sem/CustomReportBusiness.php:372\ngetAdMaterialReportList() /data/project/kmproject/application/modules/Admin/controllers/Customreport.php:114\nadMaterialReportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:09.892480",
+    "total_occurrences": 13,
+    "first_seen": "2025-11-26T09:50:41",
+    "last_seen": "2025-12-24T15:10:14"
+  },
+  "d99b1f8789a8256d79e87454df646ea2": {
+    "pattern_id": "d99b1f8789a8256d79e87454df646ea2",
+    "error_name": "getHashCode_PHPExcel.php_line901_d99b1f",
+    "signature": "getHashCode() /data/project/kmproject/application/library/PHPExcel.php:901\ngetCellXfByHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:425\napplyFromArray() /data/project/kmproject/application/library/PHPExcel/Style/Alignment.php:215\nsetHorizontal() /data/project/kmproject/application/library/Comm/Tools.php:2417\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Qtadmin/controllers/Order.php:350\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:09.903616",
+    "total_occurrences": 1,
+    "first_seen": "2025-11-27T10:15:06",
+    "last_seen": "2025-11-27T10:15:06"
+  },
+  "4d71929dfe297a12d91102a88a9d0049": {
+    "pattern_id": "4d71929dfe297a12d91102a88a9d0049",
+    "error_name": "getHashCode_PHPExcel.php_line901_4d7192",
+    "signature": "getHashCode() /data/project/kmproject/application/library/PHPExcel.php:901\ngetCellXfByHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:425\napplyFromArray() /data/project/kmproject/application/library/PHPExcel/Style/Alignment.php:215\nsetHorizontal() /data/project/kmproject/application/library/Comm/Tools.php:2417\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Admin/controllers/Order.php:641\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:09.912800",
+    "total_occurrences": 2,
+    "first_seen": "2025-11-27T10:21:34",
+    "last_seen": "2025-12-18T09:59:58"
+  },
+  "f87d075521af1f83b8d8d8f6573e8971": {
+    "pattern_id": "f87d075521af1f83b8d8d8f6573e8971",
+    "error_name": "query_Db.php_line72_f87d07",
+    "signature": "query() /data/project/kmproject/application/library/Comm/Db.php:72\nquery() /data/project/kmproject/application/library/Comm/Db.php:99\ngetAll() /data/project/kmproject/application/library/Abstract/M.php:983\nfindAll() /data/project/kmproject/application/models/Business/Order/OrderBusiness.php:2266\ndelBlacklist() /data/project/kmproject/application/modules/Qtadmin/controllers/Sms.php:197\najaxOrderAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:09.922180",
+    "total_occurrences": 1,
+    "first_seen": "2025-11-27T11:25:56",
+    "last_seen": "2025-11-27T11:25:56"
+  },
+  "1ded50796edf0bdb3b746cb55756123c": {
+    "pattern_id": "1ded50796edf0bdb3b746cb55756123c",
+    "error_name": "query_Db.php_line72_1ded50",
+    "signature": "query() /data/project/message/application/library/Comm/Db.php:72\nquery() /data/project/message/application/library/Comm/Db.php:91\ngetAll() /data/project/message/application/library/Abstract/M.php:961\nfindAll() /data/project/message/application/models/Business/Api/ApiSmsBusiness.php:279\ndaHanSanTongReport() /data/project/message/application/controllers/Api.php:172\nreceiveDaHanSanTongAction() /data/project/message/index.php:25\nrun() /data/project/message/index.php:25",
+    "created_at": "2026-03-09T08:59:09.931693",
+    "total_occurrences": 2,
+    "first_seen": "2025-11-27T16:22:32",
+    "last_seen": "2025-11-27T16:22:46"
+  },
+  "a1095ed1d3d3b574d4356b18e4ee275d": {
+    "pattern_id": "a1095ed1d3d3b574d4356b18e4ee275d",
+    "error_name": "query_Db.php_line72_a1095e",
+    "signature": "query() /data/project/kmproject/application/library/Comm/Db.php:72\nquery() /data/project/kmproject/application/library/Comm/Db.php:246\nupdate() /data/project/kmproject/application/library/Abstract/M.php:1229\nupdate() /data/project/kmproject/application/modules/Api/controllers/Api.php:591\nsendBrandCarAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:09.940740",
+    "total_occurrences": 12,
+    "first_seen": "2025-11-28T03:10:03",
+    "last_seen": "2025-11-28T03:10:58"
+  },
+  "a67af4f886fc43f1427e952a7e47145c": {
+    "pattern_id": "a67af4f886fc43f1427e952a7e47145c",
+    "error_name": "generateUniqueKey_Redis.php_line395_a67af4",
+    "signature": "generateUniqueKey() /data/project/kmproject/application/library/Abstract/Redis.php:395\nhset() /data/project/kmproject/application/modules/Api/controllers/Api.php:585\nsendBrandCarAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:09.950547",
+    "total_occurrences": 1,
+    "first_seen": "2025-11-28T03:10:47",
+    "last_seen": "2025-11-28T03:10:47"
+  },
+  "ca659201a8424a24c1a3b1e11bbd4b78": {
+    "pattern_id": "ca659201a8424a24c1a3b1e11bbd4b78",
+    "error_name": "query_Db.php_line72_ca6592",
+    "signature": "query() /data/project/kmproject/application/library/Comm/Db.php:72\nquery() /data/project/kmproject/application/library/Comm/Db.php:99\ngetAll() /data/project/kmproject/application/library/Abstract/M.php:983\nfindAll() /data/project/kmproject/application/library/Abstract/M.php:999\nfindOne() /data/project/kmproject/application/modules/Api/controllers/Api.php:757\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:09.959551",
+    "total_occurrences": 621,
+    "first_seen": "2025-11-28T03:25:02",
+    "last_seen": "2025-11-28T03:37:03"
+  },
+  "b43960d6b622d637d28b51a0bf549b72": {
+    "pattern_id": "b43960d6b622d637d28b51a0bf549b72",
+    "error_name": "query_Db.php_line72_b43960",
+    "signature": "query() /data/project/kmproject/application/library/Comm/Db.php:72\nquery() /data/project/kmproject/application/library/Comm/Db.php:99\ngetAll() /data/project/kmproject/application/library/Abstract/M.php:983\nfindAll() /data/project/kmproject/application/modules/Api/controllers/Api.php:726\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:09.968713",
+    "total_occurrences": 4,
+    "first_seen": "2025-11-28T03:25:02",
+    "last_seen": "2025-11-28T03:34:11"
+  },
+  "4629638ffb1d6c3885687098bc4eaddc": {
+    "pattern_id": "4629638ffb1d6c3885687098bc4eaddc",
+    "error_name": "getInstance_VerifyCsrfToken.php_line207_462963",
+    "signature": "getInstance() /data/project/kmproject/application/library/Service/VerifyCsrfToken.php:207\naddCookieToResponse() /data/project/kmproject/application/library/Service/VerifyCsrfToken.php:51\nhandle() /data/project/kmproject/application/plugins/VerifyCsrfToken.php:61\ndispatchLoopStartup() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:09.977712",
+    "total_occurrences": 41,
+    "first_seen": "2025-11-28T03:25:03",
+    "last_seen": "2025-11-28T03:37:03"
+  },
+  "5b8562d87ed7955b887eec7ce9110546": {
+    "pattern_id": "5b8562d87ed7955b887eec7ce9110546",
+    "error_name": "_compile_select_M.php_line979_5b8562",
+    "signature": "_compile_select() /data/project/kmproject/application/library/Abstract/M.php:979\nfindAll() /data/project/kmproject/application/library/Abstract/M.php:999\nfindOne() /data/project/kmproject/application/modules/Api/controllers/Api.php:757\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:09.987728",
+    "total_occurrences": 3,
+    "first_seen": "2025-11-28T03:25:03",
+    "last_seen": "2025-11-28T03:36:19"
+  },
+  "34be166ea6b008c4d80f9142703443cf": {
+    "pattern_id": "34be166ea6b008c4d80f9142703443cf",
+    "error_name": "session_start_RedisSession.php_line71_34be16",
+    "signature": "session_start() /data/project/kmproject/application/library/Service/RedisSession.php:71\n__construct() /data/project/kmproject/application/Bootstrap.php:58\n_initSession() /data/project/kmproject/index.php:25\nbootstrap() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:09.997902",
+    "total_occurrences": 211,
+    "first_seen": "2025-11-28T03:25:06",
+    "last_seen": "2025-11-28T03:37:03"
+  },
+  "d73288579368fdfd3449dad3710cea1d": {
+    "pattern_id": "d73288579368fdfd3449dad3710cea1d",
+    "error_name": "_has_operator_M.php_line483_d73288",
+    "signature": "_has_operator() /data/project/kmproject/application/library/Abstract/M.php:483\n_where() /data/project/kmproject/application/library/Abstract/M.php:408\nwhere() /data/project/kmproject/application/modules/Api/controllers/Api.php:757\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.009017",
+    "total_occurrences": 1,
+    "first_seen": "2025-11-28T03:25:43",
+    "last_seen": "2025-11-28T03:25:43"
+  },
+  "ecbf02e01ece568d42c715b73a494e7b": {
+    "pattern_id": "ecbf02e01ece568d42c715b73a494e7b",
+    "error_name": "query_Db.php_line267_ecbf02",
+    "signature": "query() /data/project/kmproject/application/library/Comm/Db.php:267\nsave() /data/project/kmproject/application/library/Abstract/M.php:1152\ninsert() /data/project/kmproject/application/modules/Api/controllers/Api.php:775\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.021716",
+    "total_occurrences": 1,
+    "first_seen": "2025-11-28T03:26:40",
+    "last_seen": "2025-11-28T03:26:40"
+  },
+  "ebf13b5fb416fa34eb040acc0616696b": {
+    "pattern_id": "ebf13b5fb416fa34eb040acc0616696b",
+    "error_name": "findAll_M.php_line999_ebf13b",
+    "signature": "findAll() /data/project/kmproject/application/library/Abstract/M.php:999\nfindOne() /data/project/kmproject/application/modules/Api/controllers/Api.php:757\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.032334",
+    "total_occurrences": 1,
+    "first_seen": "2025-11-28T03:26:54",
+    "last_seen": "2025-11-28T03:26:54"
+  },
+  "62f68d14d0c404e14b573ca1fe4d4fe2": {
+    "pattern_id": "62f68d14d0c404e14b573ca1fe4d4fe2",
+    "error_name": "_escape_identifiers_M.php_line1790_62f68d",
+    "signature": "_escape_identifiers() /data/project/kmproject/application/library/Abstract/M.php:1790\n_protect_identifiers() /data/project/kmproject/application/library/Abstract/M.php:472\n_where() /data/project/kmproject/application/library/Abstract/M.php:408\nwhere() /data/project/kmproject/application/modules/Api/controllers/Api.php:757\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.042737",
+    "total_occurrences": 2,
+    "first_seen": "2025-11-28T03:27:01",
+    "last_seen": "2025-11-28T03:28:31"
+  },
+  "a87e7f4187fbbf8be21977acb405c4ce": {
+    "pattern_id": "a87e7f4187fbbf8be21977acb405c4ce",
+    "error_name": "sendCarAttrAction_index.php_line25_a87e7f",
+    "signature": "sendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.053954",
+    "total_occurrences": 5,
+    "first_seen": "2025-11-28T03:27:21",
+    "last_seen": "2025-12-28T03:35:35"
+  },
+  "ef8df9119c5cb55f59191fcc3d930cc8": {
+    "pattern_id": "ef8df9119c5cb55f59191fcc3d930cc8",
+    "error_name": "_escape_identifiers_M.php_line1790_ef8df9",
+    "signature": "_escape_identifiers() /data/project/kmproject/application/library/Abstract/M.php:1790\n_protect_identifiers() /data/project/kmproject/application/library/Abstract/M.php:1375\n_compile_select() /data/project/kmproject/application/library/Abstract/M.php:979\nfindAll() /data/project/kmproject/application/library/Abstract/M.php:999\nfindOne() /data/project/kmproject/application/modules/Api/controllers/Api.php:757\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.066604",
+    "total_occurrences": 1,
+    "first_seen": "2025-11-28T03:27:56",
+    "last_seen": "2025-11-28T03:27:56"
+  },
+  "4e8fa64e21c1a541a17957ed74c97690": {
+    "pattern_id": "4e8fa64e21c1a541a17957ed74c97690",
+    "error_name": "preg_replace_M.php_line1668_4e8fa6",
+    "signature": "preg_replace() /data/project/kmproject/application/library/Abstract/M.php:1668\n_protect_identifiers() /data/project/kmproject/application/library/Abstract/M.php:472\n_where() /data/project/kmproject/application/library/Abstract/M.php:408\nwhere() /data/project/kmproject/application/modules/Api/controllers/Api.php:757\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.079129",
+    "total_occurrences": 1,
+    "first_seen": "2025-11-28T03:28:53",
+    "last_seen": "2025-11-28T03:28:53"
+  },
+  "28781ea0b3d43fe5dd979fac960a839a": {
+    "pattern_id": "28781ea0b3d43fe5dd979fac960a839a",
+    "error_name": "query_Db.php_line72_28781e",
+    "signature": "query() /data/project/kmproject/application/library/Comm/Db.php:72\nquery() /data/project/kmproject/application/library/Comm/Db.php:267\nsave() /data/project/kmproject/application/library/Abstract/M.php:1152\ninsert() /data/project/kmproject/application/modules/Api/controllers/Api.php:775\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.090426",
+    "total_occurrences": 7,
+    "first_seen": "2025-11-28T03:29:09",
+    "last_seen": "2025-11-28T03:35:16"
+  },
+  "c45206b56859ea61699cb80e84110e2a": {
+    "pattern_id": "c45206b56859ea61699cb80e84110e2a",
+    "error_name": "round_Db.php_line82_c45206",
+    "signature": "round() /data/project/kmproject/application/library/Comm/Db.php:82\nquery() /data/project/kmproject/application/library/Comm/Db.php:99\ngetAll() /data/project/kmproject/application/library/Abstract/M.php:983\nfindAll() /data/project/kmproject/application/library/Abstract/M.php:999\nfindOne() /data/project/kmproject/application/modules/Api/controllers/Api.php:757\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.100687",
+    "total_occurrences": 1,
+    "first_seen": "2025-11-28T03:29:22",
+    "last_seen": "2025-11-28T03:29:22"
+  },
+  "a414429feb29b75088b5dcb59a7f5f77": {
+    "pattern_id": "a414429feb29b75088b5dcb59a7f5f77",
+    "error_name": "thisModules_AppAdapter.php_line22_a41442",
+    "signature": "thisModules() /data/project/kmproject/application/library/Comm/AppAdapter.php:22\ngetModules() /data/project/kmproject/application/library/Comm/AppAdapter.php:303\nisAdminModules() /data/project/kmproject/application/library/Comm/Db.php:73\nquery() /data/project/kmproject/application/library/Comm/Db.php:99\ngetAll() /data/project/kmproject/application/library/Abstract/M.php:983\nfindAll() /data/project/kmproject/application/library/Abstract/M.php:999\nfindOne() /data/project/kmproject/application/modules/Api/controllers/Api.php:757\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.114754",
+    "total_occurrences": 1,
+    "first_seen": "2025-11-28T03:29:47",
+    "last_seen": "2025-11-28T03:29:47"
+  },
+  "f3d7414dfd479dc5a0aa94af82a09416": {
+    "pattern_id": "f3d7414dfd479dc5a0aa94af82a09416",
+    "error_name": "_where_M.php_line408_f3d741",
+    "signature": "_where() /data/project/kmproject/application/library/Abstract/M.php:408\nwhere() /data/project/kmproject/application/modules/Api/controllers/Api.php:757\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.127056",
+    "total_occurrences": 3,
+    "first_seen": "2025-11-28T03:29:55",
+    "last_seen": "2025-11-28T03:36:55"
+  },
+  "fab0ae9b206cecb6046f6c42b68f360f": {
+    "pattern_id": "fab0ae9b206cecb6046f6c42b68f360f",
+    "error_name": "getHttpHost_AppAdapter.php_line18_fab0ae",
+    "signature": "getHttpHost() /data/project/kmproject/application/library/Comm/AppAdapter.php:18\ngetModules() /data/project/kmproject/application/library/Comm/AppAdapter.php:303\nisAdminModules() /data/project/kmproject/application/library/Comm/Db.php:73\nquery() /data/project/kmproject/application/library/Comm/Db.php:99\ngetAll() /data/project/kmproject/application/library/Abstract/M.php:983\nfindAll() /data/project/kmproject/application/library/Abstract/M.php:999\nfindOne() /data/project/kmproject/application/modules/Api/controllers/Api.php:757\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.140912",
+    "total_occurrences": 1,
+    "first_seen": "2025-11-28T03:31:19",
+    "last_seen": "2025-11-28T03:31:19"
+  },
+  "d1e14188ed00947e1b35de14101883aa": {
+    "pattern_id": "d1e14188ed00947e1b35de14101883aa",
+    "error_name": "_reset_run_M.php_line1599_d1e141",
+    "signature": "_reset_run() /data/project/kmproject/application/library/Abstract/M.php:1599\n_reset_select() /data/project/kmproject/application/library/Abstract/M.php:985\nfindAll() /data/project/kmproject/application/library/Abstract/M.php:999\nfindOne() /data/project/kmproject/application/modules/Api/controllers/Api.php:757\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.153188",
+    "total_occurrences": 1,
+    "first_seen": "2025-11-28T03:32:07",
+    "last_seen": "2025-11-28T03:32:07"
+  },
+  "348c17a3bf12e57e45db84b6a993bd06": {
+    "pattern_id": "348c17a3bf12e57e45db84b6a993bd06",
+    "error_name": "array_walk_recursive_Db.php_line105_348c17",
+    "signature": "array_walk_recursive() /data/project/kmproject/application/library/Comm/Db.php:105\ngetAll() /data/project/kmproject/application/library/Abstract/M.php:983\nfindAll() /data/project/kmproject/application/library/Abstract/M.php:999\nfindOne() /data/project/kmproject/application/modules/Api/controllers/Api.php:757\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.163268",
+    "total_occurrences": 1,
+    "first_seen": "2025-11-28T03:32:11",
+    "last_seen": "2025-11-28T03:32:11"
+  },
+  "e960ad83fb262a9f87df7f000a9fffcb": {
+    "pattern_id": "e960ad83fb262a9f87df7f000a9fffcb",
+    "error_name": "_protect_identifiers_M.php_line472_e960ad",
+    "signature": "_protect_identifiers() /data/project/kmproject/application/library/Abstract/M.php:472\n_where() /data/project/kmproject/application/library/Abstract/M.php:408\nwhere() /data/project/kmproject/application/modules/Api/controllers/Api.php:757\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.173310",
+    "total_occurrences": 1,
+    "first_seen": "2025-11-28T03:32:17",
+    "last_seen": "2025-11-28T03:32:17"
+  },
+  "a8cab19bbe6743ba4a18e021fa44f635": {
+    "pattern_id": "a8cab19bbe6743ba4a18e021fa44f635",
+    "error_name": "error_a8cab19b_a8cab1",
+    "signature": "{closure}() /data/project/kmproject/application/library/Comm/Db.php:105\narray_walk_recursive() /data/project/kmproject/application/library/Comm/Db.php:105\ngetAll() /data/project/kmproject/application/library/Abstract/M.php:983\nfindAll() /data/project/kmproject/application/library/Abstract/M.php:999\nfindOne() /data/project/kmproject/application/modules/Api/controllers/Api.php:757\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.183891",
+    "total_occurrences": 2,
+    "first_seen": "2025-11-28T03:32:33",
+    "last_seen": "2025-11-28T03:34:02"
+  },
+  "35037179a38f6cf9f1b72103038efac7": {
+    "pattern_id": "35037179a38f6cf9f1b72103038efac7",
+    "error_name": "limit_M.php_line976_350371",
+    "signature": "limit() /data/project/kmproject/application/library/Abstract/M.php:976\nfindAll() /data/project/kmproject/application/library/Abstract/M.php:999\nfindOne() /data/project/kmproject/application/modules/Api/controllers/Api.php:757\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.195151",
+    "total_occurrences": 1,
+    "first_seen": "2025-11-28T03:32:37",
+    "last_seen": "2025-11-28T03:32:37"
+  },
+  "60875e3a0c5f8067cd1f78c1a736e90b": {
+    "pattern_id": "60875e3a0c5f8067cd1f78c1a736e90b",
+    "error_name": "filterDangerousContent_M.php_line1898_60875e",
+    "signature": "filterDangerousContent() /data/project/kmproject/application/library/Abstract/M.php:1898\nescape() /data/project/kmproject/application/library/Abstract/M.php:448\n_where() /data/project/kmproject/application/library/Abstract/M.php:408\nwhere() /data/project/kmproject/application/modules/Api/controllers/Api.php:757\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.206716",
+    "total_occurrences": 1,
+    "first_seen": "2025-11-28T03:32:51",
+    "last_seen": "2025-11-28T03:32:51"
+  },
+  "b7ecee21021a7ccc1febb2d3f94e7b79": {
+    "pattern_id": "b7ecee21021a7ccc1febb2d3f94e7b79",
+    "error_name": "array_walk_recursive_Db.php_line105_b7ecee",
+    "signature": "array_walk_recursive() /data/project/kmproject/application/library/Comm/Db.php:105\ngetAll() /data/project/kmproject/application/library/Abstract/M.php:983\nfindAll() /data/project/kmproject/application/modules/Api/controllers/Api.php:696\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.217362",
+    "total_occurrences": 1,
+    "first_seen": "2025-11-28T03:32:51",
+    "last_seen": "2025-11-28T03:32:51"
+  },
+  "8ec12c147685ef47eaa452d61b2f69a5": {
+    "pattern_id": "8ec12c147685ef47eaa452d61b2f69a5",
+    "error_name": "getAll_M.php_line983_8ec12c",
+    "signature": "getAll() /data/project/kmproject/application/library/Abstract/M.php:983\nfindAll() /data/project/kmproject/application/library/Abstract/M.php:999\nfindOne() /data/project/kmproject/application/modules/Api/controllers/Api.php:757\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.229869",
+    "total_occurrences": 1,
+    "first_seen": "2025-11-28T03:33:31",
+    "last_seen": "2025-11-28T03:33:31"
+  },
+  "da2441b8eba00e4c66986c7d5b0f2043": {
+    "pattern_id": "da2441b8eba00e4c66986c7d5b0f2043",
+    "error_name": "isAdminModules_Db.php_line73_da2441",
+    "signature": "isAdminModules() /data/project/kmproject/application/library/Comm/Db.php:73\nquery() /data/project/kmproject/application/library/Comm/Db.php:99\ngetAll() /data/project/kmproject/application/library/Abstract/M.php:983\nfindAll() /data/project/kmproject/application/library/Abstract/M.php:999\nfindOne() /data/project/kmproject/application/modules/Api/controllers/Api.php:757\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.240481",
+    "total_occurrences": 1,
+    "first_seen": "2025-11-28T03:33:35",
+    "last_seen": "2025-11-28T03:33:35"
+  },
+  "3808c7b3e2e09bbf50a213e06fdcd5ab": {
+    "pattern_id": "3808c7b3e2e09bbf50a213e06fdcd5ab",
+    "error_name": "fetch_assoc_Db.php_line101_3808c7",
+    "signature": "fetch_assoc() /data/project/kmproject/application/library/Comm/Db.php:101\ngetAll() /data/project/kmproject/application/library/Abstract/M.php:983\nfindAll() /data/project/kmproject/application/library/Abstract/M.php:999\nfindOne() /data/project/kmproject/application/models/Mod/OsCarTypeNew.php:41\ngetPriceByCarId() /data/project/kmproject/application/modules/Api/controllers/Api.php:785\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.252734",
+    "total_occurrences": 1,
+    "first_seen": "2025-11-28T03:33:45",
+    "last_seen": "2025-11-28T03:33:45"
+  },
+  "d5e780e52570af9cbe29685b41da5a50": {
+    "pattern_id": "d5e780e52570af9cbe29685b41da5a50",
+    "error_name": "stripos_Db.php_line214_d5e780",
+    "signature": "stripos() /data/project/kmproject/application/library/Comm/Db.php:214\nfilterDangerousContent() /data/project/kmproject/application/library/Abstract/M.php:1898\nescape() /data/project/kmproject/application/library/Abstract/M.php:448\n_where() /data/project/kmproject/application/library/Abstract/M.php:408\nwhere() /data/project/kmproject/application/modules/Api/controllers/Api.php:757\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.267228",
+    "total_occurrences": 2,
+    "first_seen": "2025-11-28T03:35:25",
+    "last_seen": "2025-11-28T03:35:37"
+  },
+  "625290477e2fd82588812e15e78a21dc": {
+    "pattern_id": "625290477e2fd82588812e15e78a21dc",
+    "error_name": "array_walk_recursive_Db.php_line105_625290",
+    "signature": "array_walk_recursive() /data/project/kmproject/application/library/Comm/Db.php:105\ngetAll() /data/project/kmproject/application/library/Abstract/M.php:983\nfindAll() /data/project/kmproject/application/modules/Api/controllers/Api.php:726\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.278568",
+    "total_occurrences": 1,
+    "first_seen": "2025-11-28T03:35:28",
+    "last_seen": "2025-11-28T03:35:28"
+  },
+  "204d28b629c98a010e54b6f6b471a59f": {
+    "pattern_id": "204d28b629c98a010e54b6f6b471a59f",
+    "error_name": "getDbRead_M.php_line1896_204d28",
+    "signature": "getDbRead() /data/project/kmproject/application/library/Abstract/M.php:1896\nescape() /data/project/kmproject/application/library/Abstract/M.php:448\n_where() /data/project/kmproject/application/library/Abstract/M.php:408\nwhere() /data/project/kmproject/application/modules/Api/controllers/Api.php:757\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.289710",
+    "total_occurrences": 1,
+    "first_seen": "2025-11-28T03:35:29",
+    "last_seen": "2025-11-28T03:35:29"
+  },
+  "147b05d324b7d17a47a590367d03199c": {
+    "pattern_id": "147b05d324b7d17a47a590367d03199c",
+    "error_name": "strtolower_Db.php_line214_147b05",
+    "signature": "strtolower() /data/project/kmproject/application/library/Comm/Db.php:214\nfilterDangerousContent() /data/project/kmproject/application/library/Comm/Db.php:179\nescape_str() /data/project/kmproject/application/library/Abstract/M.php:1902\nescape() /data/project/kmproject/application/library/Abstract/M.php:478\n_where() /data/project/kmproject/application/library/Abstract/M.php:408\nwhere() /data/project/kmproject/application/modules/Api/controllers/Api.php:757\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.301354",
+    "total_occurrences": 1,
+    "first_seen": "2025-11-28T03:35:33",
+    "last_seen": "2025-11-28T03:35:33"
+  },
+  "566cd6d607e184df77963c9de1591cc3": {
+    "pattern_id": "566cd6d607e184df77963c9de1591cc3",
+    "error_name": "getModules_AppAdapter.php_line303_566cd6",
+    "signature": "getModules() /data/project/kmproject/application/library/Comm/AppAdapter.php:303\nisAdminModules() /data/project/kmproject/application/library/Comm/Db.php:73\nquery() /data/project/kmproject/application/library/Comm/Db.php:99\ngetAll() /data/project/kmproject/application/library/Abstract/M.php:983\nfindAll() /data/project/kmproject/application/modules/Api/controllers/Api.php:726\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.316043",
+    "total_occurrences": 1,
+    "first_seen": "2025-11-28T03:36:55",
+    "last_seen": "2025-11-28T03:36:55"
+  },
+  "2e286af93a91c185898dd0769d3a44b9": {
+    "pattern_id": "2e286af93a91c185898dd0769d3a44b9",
+    "error_name": "query_Db.php_line72_2e286a",
+    "signature": "query() /data/project/kmproject/application/library/Comm/Db.php:72\nquery() /data/project/kmproject/application/library/Comm/Db.php:99\ngetAll() /data/project/kmproject/application/library/Abstract/M.php:983\nfindAll() /data/project/kmproject/application/models/Business/Order/OrderBusiness.php:4498\ngetKmTelcount() /data/project/kmproject/application/models/Business/Order/OrderBusiness.php:4449\ngetKmSighnum() /data/project/kmproject/application/models/Business/Order/OrderBusiness.php:4347\nchageType() /data/project/kmproject/application/models/Business/Order/OrderBusiness.php:431\ngetAreaManageOrderInfo() /data/project/kmproject/application/modules/Admin/controllers/Order.php:617\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.330072",
+    "total_occurrences": 5,
+    "first_seen": "2025-11-28T18:06:17",
+    "last_seen": "2026-01-28T13:15:26"
+  },
+  "bc9dc5ea58c0f52ff9962c6ac0ff0b9f": {
+    "pattern_id": "bc9dc5ea58c0f52ff9962c6ac0ff0b9f",
+    "error_name": "md5_Fill.php_line317_bc9dc5",
+    "signature": "md5() /data/project/kmproject/application/library/PHPExcel/Style/Fill.php:317\ngetHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:636\ngetHashCode() /data/project/kmproject/application/library/PHPExcel.php:901\ngetCellXfByHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:425\napplyFromArray() /data/project/kmproject/application/library/PHPExcel/Style/Alignment.php:215\nsetHorizontal() /data/project/kmproject/application/library/Comm/Tools.php:2417\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Admin/controllers/Order.php:641\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.342266",
+    "total_occurrences": 1,
+    "first_seen": "2025-11-29T11:00:33",
+    "last_seen": "2025-11-29T11:00:33"
+  },
+  "72b68c4c77284a8a787a2aa9235e7cf4": {
+    "pattern_id": "72b68c4c77284a8a787a2aa9235e7cf4",
+    "error_name": "curl_exec_TtAPICoreBusiness.php_line332_72b68c",
+    "signature": "curl_exec() /data/project/kmproject/application/models/Business/SemApi/Todayhead/TtAPICoreBusiness.php:332\nexecuteCurl() /data/project/kmproject/application/models/Business/SemApi/Todayhead/TtAPICoreBusiness.php:208\nttExecute() /data/project/kmproject/application/models/Business/SemApi/Todayhead/TtReportBusiness.php:106\ngetUpgradedReport() /data/project/kmproject/application/models/Business/SemApi/Todayhead/TtReportBusiness.php:117\ngetCustomReport() /data/project/kmproject/application/models/Business/SemApi/Todayhead/TtReportBusiness.php:60\ngetTodayReport() /data/project/kmproject/application/models/Business/SemApi/Todayhead/TodayheadBusiness.php:2128\ngetAccCostTotal() /data/project/kmproject/application/models/Business/Sem/ApiBusiness.php:3978\ngetAccCostList() /data/project/kmproject/application/modules/Lzadmin/controllers/Tgclient.php:3629\naccCostAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.354255",
+    "total_occurrences": 1,
+    "first_seen": "2025-11-30T09:27:06",
+    "last_seen": "2025-11-30T09:27:06"
+  },
+  "5ffcad68dfa5f9c1c91df431744404ec": {
+    "pattern_id": "5ffcad68dfa5f9c1c91df431744404ec",
+    "error_name": "query_Db.php_line72_5ffcad",
+    "signature": "query() /data/project/kmproject/application/library/Comm/Db.php:72\nquery() /data/project/kmproject/application/library/Comm/Db.php:99\ngetAll() /data/project/kmproject/application/library/Abstract/M.php:983\nfindAll() /data/project/kmproject/application/models/Mod/TgOrder.php:160\ngetZpOrderInfoMod() /data/project/kmproject/application/models/Business/Analysis/AnalysisBusiness.php:2072\ngetKmDataList() /data/project/kmproject/application/modules/Admin/controllers/Analysis.php:499\nnewKmDataListAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.366937",
+    "total_occurrences": 20,
+    "first_seen": "2025-12-01T09:21:34",
+    "last_seen": "2026-01-15T14:40:49"
+  },
+  "47def9fb2aa5c6a6eb4bc1a03c3e7963": {
+    "pattern_id": "47def9fb2aa5c6a6eb4bc1a03c3e7963",
+    "error_name": "query_Db.php_line72_47def9",
+    "signature": "query() /data/project/kmproject/application/library/Comm/Db.php:72\nquery() /data/project/kmproject/application/library/Comm/Db.php:99\ngetAll() /data/project/kmproject/application/library/Abstract/M.php:983\nfindAll() /data/project/kmproject/application/models/Mod/TgOrder.php:160\ngetZpOrderInfoMod() /data/project/kmproject/application/models/Business/Analysis/AnalysisBusiness.php:2072\ngetKmDataList() /data/project/kmproject/application/modules/Qtadmin/controllers/Analysis.php:408\nAcDataListAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.378734",
+    "total_occurrences": 3,
+    "first_seen": "2025-12-01T09:22:18",
+    "last_seen": "2026-01-04T14:13:43"
+  },
+  "214994803d57e3f3ae184f4ff77647e4": {
+    "pattern_id": "214994803d57e3f3ae184f4ff77647e4",
+    "error_name": "getHashCode_Style.php_line637_214994",
+    "signature": "getHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:637\ngetHashCode() /data/project/kmproject/application/library/PHPExcel.php:901\ngetCellXfByHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:425\napplyFromArray() /data/project/kmproject/application/library/PHPExcel/Style/Alignment.php:215\nsetHorizontal() /data/project/kmproject/application/library/Comm/Tools.php:2417\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Admin/controllers/Order.php:641\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.390560",
+    "total_occurrences": 2,
+    "first_seen": "2025-12-02T15:05:55",
+    "last_seen": "2025-12-10T18:11:11"
+  },
+  "286a92c39f8f5700fb4392c1ec0fb371": {
+    "pattern_id": "286a92c39f8f5700fb4392c1ec0fb371",
+    "error_name": "query_Db.php_line72_286a92",
+    "signature": "query() /data/project/kmproject/application/library/Comm/Db.php:72\nquery() /data/project/kmproject/application/library/Comm/Db.php:99\ngetAll() /data/project/kmproject/application/library/Abstract/M.php:983\nfindAll() /data/project/kmproject/application/models/Business/Sem/AccountBusiness.php:370\ngetAccount() /data/project/kmproject/application/models/Business/Sem/AccountBusiness.php:152\nAccountSave() /data/project/kmproject/application/models/Business/SemApi/Todayhead/TtAPICoreBusiness.php:452\nupAccessToken() /data/project/kmproject/application/models/Business/SemApi/Todayhead/TtAPICoreBusiness.php:96\ngetAccessToken() /data/project/kmproject/application/models/Business/SemApi/Todayhead/TtAdvertiserBusiness.php:37\naccessToken() /data/project/kmproject/application/models/Business/Sem/OauthBusiness.php:62\naccessToken() /data/project/kmproject/application/modules/Lzadmin/controllers/Tgclient.php:3669\ngetTodayAccTokenAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.403101",
+    "total_occurrences": 1,
+    "first_seen": "2025-12-02T16:18:54",
+    "last_seen": "2025-12-02T16:18:54"
+  },
+  "3e2f2762286bec275194e3ddd6bcaa8e": {
+    "pattern_id": "3e2f2762286bec275194e3ddd6bcaa8e",
+    "error_name": "error_3e2f2762_3e2f27",
+    "signature": "???() /data/project/kmproject/application/library/PHPExcel/Style/Supervisor.php:126\n__clone() unknown:0\n???() /data/project/kmproject/application/library/PHPExcel/Style.php:422\napplyFromArray() /data/project/kmproject/application/library/PHPExcel/Style/Alignment.php:215\nsetHorizontal() /data/project/kmproject/application/library/Comm/Tools.php:2417\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Admin/controllers/Order.php:641\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.416869",
+    "total_occurrences": 1,
+    "first_seen": "2025-12-02T17:22:57",
+    "last_seen": "2025-12-02T17:22:57"
+  },
+  "121de3cd538e5d7881420270acd5c3fb": {
+    "pattern_id": "121de3cd538e5d7881420270acd5c3fb",
+    "error_name": "md5_Color.php_line425_121de3",
+    "signature": "md5() /data/project/kmproject/application/library/PHPExcel/Style/Color.php:425\ngetHashCode() /data/project/kmproject/application/library/PHPExcel/Style/Fill.php:315\ngetHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:636\ngetHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:425\napplyFromArray() /data/project/kmproject/application/library/PHPExcel/Style/Alignment.php:215\nsetHorizontal() /data/project/kmproject/application/library/Comm/Tools.php:2417\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Admin/controllers/Order.php:641\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.428956",
+    "total_occurrences": 1,
+    "first_seen": "2025-12-03T09:41:00",
+    "last_seen": "2025-12-03T09:41:00"
+  },
+  "2f1098d57338c3add28adbcb7d3cc5af": {
+    "pattern_id": "2f1098d57338c3add28adbcb7d3cc5af",
+    "error_name": "getHashCode_Borders.php_line418_2f1098",
+    "signature": "getHashCode() /data/project/kmproject/application/library/PHPExcel/Style/Borders.php:418\ngetHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:638\ngetHashCode() /data/project/kmproject/application/library/PHPExcel.php:901\ngetCellXfByHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:425\napplyFromArray() /data/project/kmproject/application/library/PHPExcel/Style/Alignment.php:215\nsetHorizontal() /data/project/kmproject/application/library/Comm/Tools.php:2417\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Admin/controllers/Order.php:641\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.441353",
+    "total_occurrences": 1,
+    "first_seen": "2025-12-03T15:18:59",
+    "last_seen": "2025-12-03T15:18:59"
+  },
+  "379ff5975c860a1115e666a906cf785b": {
+    "pattern_id": "379ff5975c860a1115e666a906cf785b",
+    "error_name": "query_Db.php_line72_379ff5",
+    "signature": "query() /data/project/kmproject/application/library/Comm/Db.php:72\nquery() /data/project/kmproject/application/library/Comm/Db.php:99\ngetAll() /data/project/kmproject/application/library/Abstract/M.php:983\nfindAll() /data/project/kmproject/application/models/Business/Order/OrderBusiness.php:2204\ngetOrderNumByCate() /data/project/kmproject/application/modules/Kmadminwap/controllers/Order.php:354\ndetailsAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.454038",
+    "total_occurrences": 1,
+    "first_seen": "2025-12-03T18:12:18",
+    "last_seen": "2025-12-03T18:12:18"
+  },
+  "35ac3734177c861eb0cf87f45711f3fc": {
+    "pattern_id": "35ac3734177c861eb0cf87f45711f3fc",
+    "error_name": "query_Db.php_line72_35ac37",
+    "signature": "query() /data/project/kmproject/application/library/Comm/Db.php:72\nquery() /data/project/kmproject/application/library/Abstract/M.php:1294\nquery_sql() /data/project/kmproject/application/models/Business/Order/OrderBusiness.php:368\ngetAreaManageOrderInfo() /data/project/kmproject/application/modules/Admin/controllers/Order.php:356\ndetailsAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.466295",
+    "total_occurrences": 6,
+    "first_seen": "2025-12-03T19:24:04",
+    "last_seen": "2025-12-03T19:24:10"
+  },
+  "d3617ed1267f8c492b400294f782da77": {
+    "pattern_id": "d3617ed1267f8c492b400294f782da77",
+    "error_name": "query_Db.php_line72_d3617e",
+    "signature": "query() /data/project/kmproject/application/library/Comm/Db.php:72\nquery() /data/project/kmproject/application/library/Comm/Db.php:99\ngetAll() /data/project/kmproject/application/library/Abstract/M.php:983\nfindAll() /data/project/kmproject/application/models/Business/Order/OrderBusiness.php:578\ngetOrderInfoByCate() /data/project/kmproject/application/modules/Admin/controllers/Order.php:363\ndetailsAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.479114",
+    "total_occurrences": 119,
+    "first_seen": "2025-12-04T09:29:57",
+    "last_seen": "2026-01-08T11:07:25"
+  },
+  "61b5ee8d7a30c0facc9a2f70b8797492": {
+    "pattern_id": "61b5ee8d7a30c0facc9a2f70b8797492",
+    "error_name": "getHashCode_Style.php_line639_61b5ee",
+    "signature": "getHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:639\ngetHashCode() /data/project/kmproject/application/library/PHPExcel.php:901\ngetCellXfByHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:425\napplyFromArray() /data/project/kmproject/application/library/PHPExcel/Style/Alignment.php:215\nsetHorizontal() /data/project/kmproject/application/library/Comm/Tools.php:2417\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Admin/controllers/Order.php:641\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.491688",
+    "total_occurrences": 2,
+    "first_seen": "2025-12-04T13:00:31",
+    "last_seen": "2026-01-01T17:33:31"
+  },
+  "32b6d068bb7118abaa39da5ddd43c59c": {
+    "pattern_id": "32b6d068bb7118abaa39da5ddd43c59c",
+    "error_name": "query_Db.php_line72_32b6d0",
+    "signature": "query() /data/project/kmproject/application/library/Comm/Db.php:72\nquery() /data/project/kmproject/application/library/Comm/Db.php:99\ngetAll() /data/project/kmproject/application/library/Abstract/M.php:983\nfindAll() /data/project/kmproject/application/models/Business/Order/OrderRefBusiness.php:2837\ngetOrderLocaInfo() /data/project/kmproject/application/modules/Admin/controllers/Order.php:636\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.504354",
+    "total_occurrences": 3,
+    "first_seen": "2025-12-04T13:34:19",
+    "last_seen": "2026-01-06T11:42:06"
+  },
+  "84a84843eb178bd33c6b4ab0fb881f0c": {
+    "pattern_id": "84a84843eb178bd33c6b4ab0fb881f0c",
+    "error_name": "query_Db.php_line72_84a848",
+    "signature": "query() /data/project/message/application/library/Comm/Db.php:72\nquery() /data/project/message/application/library/Comm/Db.php:133\nmulti_query() /data/project/message/application/library/Abstract/M.php:1274\nmulti_query_sql() /data/project/message/application/models/Mod/SysMessageReceiver.php:105\ncreateBatchMessageReceivers() /data/project/message/application/models/Business/Message/MessageBusiness.php:44\ncreateBatchCustomizeMessages() /data/project/message/application/controllers/Message.php:24\nsendAction() /data/project/message/index.php:25\nrun() /data/project/message/index.php:25",
+    "created_at": "2026-03-09T08:59:10.517601",
+    "total_occurrences": 4,
+    "first_seen": "2025-12-04T13:40:39",
+    "last_seen": "2025-12-31T10:40:53"
+  },
+  "8ba612d7671e4d498489ae987581a007": {
+    "pattern_id": "8ba612d7671e4d498489ae987581a007",
+    "error_name": "getHashCode_Style.php_line642_8ba612",
+    "signature": "getHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:642\ngetHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:425\napplyFromArray() /data/project/kmproject/application/library/PHPExcel/Style/Alignment.php:215\nsetHorizontal() /data/project/kmproject/application/library/Comm/Tools.php:2417\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Admin/controllers/Order.php:641\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.530631",
+    "total_occurrences": 1,
+    "first_seen": "2025-12-04T17:12:45",
+    "last_seen": "2025-12-04T17:12:45"
+  },
+  "bde653f146951455ba2b111b65329f7a": {
+    "pattern_id": "bde653f146951455ba2b111b65329f7a",
+    "error_name": "query_Db.php_line72_bde653",
+    "signature": "query() /data/project/kmproject/application/library/Comm/Db.php:72\nquery() /data/project/kmproject/application/library/Comm/Db.php:99\ngetAll() /data/project/kmproject/application/library/Abstract/M.php:983\nfindAll() /data/project/kmproject/application/models/Mod/TgOrder.php:132\ngetChannelTgOrderNum() /data/project/kmproject/application/models/Business/Analysis/AnalysisBusiness.php:2071\ngetKmDataList() /data/project/kmproject/application/modules/Kmadminwap/controllers/Analysis.php:191\nnewKmDataListAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.543996",
+    "total_occurrences": 1,
+    "first_seen": "2025-12-04T23:20:10",
+    "last_seen": "2025-12-04T23:20:10"
+  },
+  "81eeb78bbf7dc1d3ab79f730aa67cf78": {
+    "pattern_id": "81eeb78bbf7dc1d3ab79f730aa67cf78",
+    "error_name": "query_Db.php_line72_81eeb7",
+    "signature": "query() /data/project/kmproject/application/library/Comm/Db.php:72\nquery() /data/project/kmproject/application/library/Comm/Db.php:99\ngetAll() /data/project/kmproject/application/library/Abstract/M.php:983\nfindAll() /data/project/kmproject/application/models/Mod/KmAcDataSource.php:101\ngetXfAndBmData() /data/project/kmproject/application/models/Business/Analysis/AnalysisBusiness.php:2069\ngetKmDataList() /data/project/kmproject/application/modules/Kmadminwap/controllers/Analysis.php:191\nnewKmDataListAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.557777",
+    "total_occurrences": 2,
+    "first_seen": "2025-12-04T23:20:12",
+    "last_seen": "2025-12-04T23:20:14"
+  },
+  "c499bbff47b17200e901b3e4786dcb06": {
+    "pattern_id": "c499bbff47b17200e901b3e4786dcb06",
+    "error_name": "md5_Protection.php_line203_c499bb",
+    "signature": "md5() /data/project/kmproject/application/library/PHPExcel/Style/Protection.php:203\ngetHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:642\ngetHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:425\napplyFromArray() /data/project/kmproject/application/library/PHPExcel/Style/Alignment.php:215\nsetHorizontal() /data/project/kmproject/application/library/Comm/Tools.php:2417\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Admin/controllers/Order.php:641\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.571363",
+    "total_occurrences": 1,
+    "first_seen": "2025-12-05T09:55:01",
+    "last_seen": "2025-12-05T09:55:01"
+  },
+  "35e6298a81e6724eff0fa5a3cc203389": {
+    "pattern_id": "35e6298a81e6724eff0fa5a3cc203389",
+    "error_name": "curl_exec_Http.php_line131_35e629",
+    "signature": "curl_exec() /data/project/kmproject/application/library/Util/Http.php:131\ncurl() /data/project/kmproject/application/models/Server/Business/CarShow/CarShowBusiness.php:767\ngetCzUrl() /data/project/kmproject/application/models/Server/Business/CarShow/CarShowBusiness.php:402\nafterCarShowSaveForTemp() /data/project/kmproject/application/models/Server/Services/Category/CategoryServices.php:491\ndelCarShowCate() /data/project/kmproject/application/models/Server/Business/Category/CategoryBusiness.php:167\ncategorySave() /data/project/kmproject/application/modules/Admin/controllers/Category.php:299\ndelBrandsAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.585303",
+    "total_occurrences": 1,
+    "first_seen": "2025-12-05T14:58:18",
+    "last_seen": "2025-12-05T14:58:18"
+  },
+  "bb7badf08161a1754997df288fa864fc": {
+    "pattern_id": "bb7badf08161a1754997df288fa864fc",
+    "error_name": "getActiveSheet_Supervisor.php_line94_bb7bad",
+    "signature": "getActiveSheet() /data/project/kmproject/application/library/PHPExcel/Style/Supervisor.php:94\ngetActiveSheet() /data/project/kmproject/application/library/PHPExcel/Style/Supervisor.php:94\ngetActiveSheet() /data/project/kmproject/application/library/PHPExcel/Style/Alignment.php:215\nsetHorizontal() /data/project/kmproject/application/library/Comm/Tools.php:2417\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Admin/controllers/Order.php:641\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.597717",
+    "total_occurrences": 1,
+    "first_seen": "2025-12-05T16:10:35",
+    "last_seen": "2025-12-05T16:10:35"
+  },
+  "d5d82bdaf59183b619ea889793bccc97": {
+    "pattern_id": "d5d82bdaf59183b619ea889793bccc97",
+    "error_name": "query_Db.php_line72_d5d82b",
+    "signature": "query() /data/project/kmproject/application/library/Comm/Db.php:72\nquery() /data/project/kmproject/application/library/Comm/Db.php:99\ngetAll() /data/project/kmproject/application/library/Abstract/M.php:983\nfindAll() /data/project/kmproject/application/models/Business/Statics/CarShowSaleOrderBusiness.php:96\ngetCarShowSaleOrderDetailByDayRange() /data/project/kmproject/application/modules/Admin/controllers/Userlogin.php:332\nzhanZhangHomeAction() /data/project/kmproject/application/modules/Admin/controllers/Userlogin.php:60\nIndexAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.611478",
+    "total_occurrences": 2,
+    "first_seen": "2025-12-05T16:35:48",
+    "last_seen": "2025-12-05T16:35:53"
+  },
+  "f1581e5d12ff38e79d58f5af074ebc04": {
+    "pattern_id": "f1581e5d12ff38e79d58f5af074ebc04",
+    "error_name": "query_Db.php_line72_f1581e",
+    "signature": "query() /data/project/kmproject/application/library/Comm/Db.php:72\nquery() /data/project/kmproject/application/library/Comm/Db.php:99\ngetAll() /data/project/kmproject/application/library/Abstract/M.php:983\nfindAll() /data/project/kmproject/application/library/Abstract/M.php:999\nfindOne() /data/project/kmproject/application/models/Trait/Model/ModelQuery.php:29\nvalue() /data/project/kmproject/application/models/Business/Statics/CarShowSaleOrderBusiness.php:237\ngetSaleOrderByDayRange() /data/project/kmproject/application/modules/Admin/controllers/Userlogin.php:380\nadminHomeAction() /data/project/kmproject/application/modules/Admin/controllers/Userlogin.php:60\nIndexAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.624954",
+    "total_occurrences": 4,
+    "first_seen": "2025-12-05T16:45:10",
+    "last_seen": "2025-12-05T16:45:46"
+  },
+  "0bd5435dd4a19dc7df3279e4dd24ff25": {
+    "pattern_id": "0bd5435dd4a19dc7df3279e4dd24ff25",
+    "error_name": "query_Db.php_line72_0bd543",
+    "signature": "query() /data/project/kmproject/application/library/Comm/Db.php:72\nquery() /data/project/kmproject/application/library/Comm/Db.php:99\ngetAll() /data/project/kmproject/application/library/Abstract/M.php:983\nfindAll() /data/project/kmproject/application/models/Business/Statics/CarShowSaleOrderBusiness.php:288\ngetCarShowSaleOrderDetailByShowIds() /data/project/kmproject/application/modules/Admin/controllers/Userlogin.php:441\ngetCarShowSaleOrderStaticsAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.638217",
+    "total_occurrences": 2,
+    "first_seen": "2025-12-05T16:45:22",
+    "last_seen": "2025-12-05T16:45:47"
+  },
+  "662b4339daed98b00cf633528dfaa699": {
+    "pattern_id": "662b4339daed98b00cf633528dfaa699",
+    "error_name": "query_Db.php_line72_662b43",
+    "signature": "query() /data/project/kmproject/application/library/Comm/Db.php:72\nquery() /data/project/kmproject/application/library/Comm/Db.php:99\ngetAll() /data/project/kmproject/application/library/Abstract/M.php:983\nfindAll() /data/project/kmproject/application/models/Mod/KmAcDataSource.php:101\ngetXfAndBmData() /data/project/kmproject/application/models/Business/Analysis/AnalysisBusiness.php:2069\ngetKmDataList() /data/project/kmproject/application/modules/Admin/controllers/Analysis.php:499\nnewKmDataListAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.653366",
+    "total_occurrences": 3,
+    "first_seen": "2025-12-05T16:45:40",
+    "last_seen": "2025-12-26T16:11:35"
+  },
+  "ba67e0fbbd2b46dae6b78d5d30e09dd3": {
+    "pattern_id": "ba67e0fbbd2b46dae6b78d5d30e09dd3",
+    "error_name": "query_Db.php_line72_ba67e0",
+    "signature": "query() /data/project/kmproject/application/library/Comm/Db.php:72\nquery() /data/project/kmproject/application/library/Comm/Db.php:99\ngetAll() /data/project/kmproject/application/library/Abstract/M.php:983\nfindAll() /data/project/kmproject/application/models/Mod/TgOrder.php:132\ngetChannelTgOrderNum() /data/project/kmproject/application/models/Business/Analysis/AnalysisBusiness.php:2071\ngetKmDataList() /data/project/kmproject/application/modules/Admin/controllers/Analysis.php:499\nnewKmDataListAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.667774",
+    "total_occurrences": 1,
+    "first_seen": "2025-12-05T16:46:39",
+    "last_seen": "2025-12-05T16:46:39"
+  },
+  "06af0935e255d56d9180d03acb1bd5da": {
+    "pattern_id": "06af0935e255d56d9180d03acb1bd5da",
+    "error_name": "query_Db.php_line72_06af09",
+    "signature": "query() /data/project/kmproject/application/library/Comm/Db.php:72\nquery() /data/project/kmproject/application/library/Comm/Db.php:99\ngetAll() /data/project/kmproject/application/library/Abstract/M.php:983\nfindAll() /data/project/kmproject/application/models/Business/Statics/CarShowSaleOrderBusiness.php:1263\ngetCarShowStatics() /data/project/kmproject/application/modules/Admin/controllers/Analysis.php:636\nshowTwoAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.681330",
+    "total_occurrences": 1,
+    "first_seen": "2025-12-05T16:46:58",
+    "last_seen": "2025-12-05T16:46:58"
+  },
+  "f2859461609af3c20416587c45dddfaa": {
+    "pattern_id": "f2859461609af3c20416587c45dddfaa",
+    "error_name": "getHashCode_Style.php_line425_f28594",
+    "signature": "getHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:425\napplyFromArray() /data/project/kmproject/application/library/PHPExcel/Style/Alignment.php:215\nsetHorizontal() /data/project/kmproject/application/library/Comm/Tools.php:2417\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Admin/controllers/Order.php:641\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.696133",
+    "total_occurrences": 1,
+    "first_seen": "2025-12-05T19:04:16",
+    "last_seen": "2025-12-05T19:04:16"
+  },
+  "61cef566a4629289155d65b4610b77d6": {
+    "pattern_id": "61cef566a4629289155d65b4610b77d6",
+    "error_name": "__clone_unknown_line0_61cef5",
+    "signature": "__clone() unknown:0\n???() /data/project/kmproject/application/library/PHPExcel/Style/Supervisor.php:126\n__clone() unknown:0\n???() /data/project/kmproject/application/library/PHPExcel/Style.php:422\napplyFromArray() /data/project/kmproject/application/library/PHPExcel/Style/Alignment.php:215\nsetHorizontal() /data/project/kmproject/application/library/Comm/Tools.php:2417\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Admin/controllers/Order.php:641\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.710539",
+    "total_occurrences": 1,
+    "first_seen": "2025-12-06T19:36:50",
+    "last_seen": "2025-12-06T19:36:50"
+  },
+  "ed23eebe7e4d7fea17ac8ebb797287af": {
+    "pattern_id": "ed23eebe7e4d7fea17ac8ebb797287af",
+    "error_name": "query_Db.php_line72_ed23ee",
+    "signature": "query() /data/project/kmproject/application/library/Comm/Db.php:72\nquery() /data/project/kmproject/application/library/Comm/Db.php:267\nsave() /data/project/kmproject/application/library/Abstract/M.php:1152\ninsert() /data/project/kmproject/application/models/Business/Order/OrderRefBusiness.php:737\nImportOrderData() /data/project/kmproject/application/modules/Admin/controllers/Order.php:815\nexportOrderAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.724211",
+    "total_occurrences": 1,
+    "first_seen": "2025-12-07T09:07:07",
+    "last_seen": "2025-12-07T09:07:07"
+  },
+  "22150266ef74cef8696cd7240d075791": {
+    "pattern_id": "22150266ef74cef8696cd7240d075791",
+    "error_name": "query_Db.php_line72_221502",
+    "signature": "query() /data/project/kmproject/application/library/Comm/Db.php:72\nquery() /data/project/kmproject/application/library/Comm/Db.php:99\ngetAll() /data/project/kmproject/application/library/Abstract/M.php:983\nfindAll() /data/project/kmproject/application/library/Abstract/M.php:999\nfindOne() /data/project/kmproject/application/models/Business/Analysis/AnalysisBusiness.php:1831\nAddCzdata() /data/project/kmproject/application/models/Business/Analysis/AnalysisBusiness.php:1332\nczImportData() /data/project/kmproject/application/modules/Admin/controllers/Analysis.php:308\nczImportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.737880",
+    "total_occurrences": 1,
+    "first_seen": "2025-12-07T09:13:59",
+    "last_seen": "2025-12-07T09:13:59"
+  },
+  "884a8eb8f2ba8d7601a3e5a496247d5f": {
+    "pattern_id": "884a8eb8f2ba8d7601a3e5a496247d5f",
+    "error_name": "__call_MessageBusiness.php_line79_884a8e",
+    "signature": "__call() /data/project/kmproject/application/models/Business/Messages/MessageBusiness.php:79\ncall() /data/project/kmproject/application/models/Business/Messages/MessageBusiness.php:128\n__call() /data/project/kmproject/application/models/Business/Sms/ShortMessageBusiness.php:109\nsendSingleValidateCustomizeByMobile() /data/project/kmproject/application/models/Business/Order/PreOrderBusiness.php:614\nsetMessage() /data/project/kmproject/application/models/Business/Order/OrderRefBusiness.php:740\nImportOrderData() /data/project/kmproject/application/modules/Admin/controllers/Order.php:815\nexportOrderAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.751864",
+    "total_occurrences": 4,
+    "first_seen": "2025-12-08T09:25:37",
+    "last_seen": "2026-01-05T09:17:42"
+  },
+  "7af4510f8a42e589ceaec30bd7beb9b6": {
+    "pattern_id": "7af4510f8a42e589ceaec30bd7beb9b6",
+    "error_name": "getHashCode_Border.php_line289_7af451",
+    "signature": "getHashCode() /data/project/kmproject/application/library/PHPExcel/Style/Border.php:289\ngetHashCode() /data/project/kmproject/application/library/PHPExcel/Style/Borders.php:417\ngetHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:638\ngetHashCode() /data/project/kmproject/application/library/PHPExcel.php:901\ngetCellXfByHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:425\napplyFromArray() /data/project/kmproject/application/library/PHPExcel/Style/Alignment.php:215\nsetHorizontal() /data/project/kmproject/application/library/Comm/Tools.php:2417\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Admin/controllers/Order.php:641\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.765638",
+    "total_occurrences": 1,
+    "first_seen": "2025-12-08T09:40:41",
+    "last_seen": "2025-12-08T09:40:41"
+  },
+  "125f5ae86c5e9b9c763f88113a221f1e": {
+    "pattern_id": "125f5ae86c5e9b9c763f88113a221f1e",
+    "error_name": "query_Db.php_line72_125f5a",
+    "signature": "query() /data/project/kmproject/application/library/Comm/Db.php:72\nquery() /data/project/kmproject/application/library/Comm/Db.php:99\ngetAll() /data/project/kmproject/application/library/Abstract/M.php:983\nfindAll() /data/project/kmproject/application/library/Abstract/M.php:999\nfindOne() /data/project/kmproject/application/models/Mod/OsCategory.php:131\ngetCateIdByCateNameMod() /data/project/kmproject/application/models/Business/Order/OrderRefBusiness.php:633\nImportOrderData() /data/project/kmproject/application/modules/Admin/controllers/Order.php:815\nexportOrderAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.780840",
+    "total_occurrences": 2,
+    "first_seen": "2025-12-08T13:36:22",
+    "last_seen": "2025-12-10T17:00:59"
+  },
+  "96d858192b86981c27a1fe16f53f992d": {
+    "pattern_id": "96d858192b86981c27a1fe16f53f992d",
+    "error_name": "query_Db.php_line72_96d858",
+    "signature": "query() /data/project/kmproject/application/library/Comm/Db.php:72\nquery() /data/project/kmproject/application/library/Comm/Db.php:99\ngetAll() /data/project/kmproject/application/library/Abstract/M.php:983\nfindAll() /data/project/kmproject/application/models/Business/Order/OrderRefBusiness.php:2837\ngetOrderLocaInfo() /data/project/kmproject/application/modules/Qtadmin/controllers/Order.php:346\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.796311",
+    "total_occurrences": 2,
+    "first_seen": "2025-12-08T14:59:13",
+    "last_seen": "2026-01-09T14:11:51"
+  },
+  "b67343db0fd11eddf7efda99c1cb6259": {
+    "pattern_id": "b67343db0fd11eddf7efda99c1cb6259",
+    "error_name": "query_Db.php_line72_b67343",
+    "signature": "query() /data/project/kmproject/application/library/Comm/Db.php:72\nquery() /data/project/kmproject/application/library/Comm/Db.php:99\ngetAll() /data/project/kmproject/application/library/Abstract/M.php:983\nfindAll() /data/project/kmproject/application/library/Abstract/M.php:999\nfindOne() /data/project/kmproject/application/models/Business/User/OsLoginBusiness.php:839\ngetBindInfoByUserId() /data/project/kmproject/application/models/Business/User/OsUserBusiness.php:2124\ndealUserData() /data/project/kmproject/application/models/Business/User/OsUserBusiness.php:3050\ngetChildUserInfo() /data/project/kmproject/application/models/Business/User/OsUserBusiness.php:3088\ngetLiziSubRoles() /data/project/kmproject/application/models/Business/User/PreUserBusiness.php:1207\ngetUserListByUserId() /data/project/kmproject/application/modules/Lzadmin/controllers/Osuser.php:375\nlistAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.809856",
+    "total_occurrences": 1,
+    "first_seen": "2025-12-09T10:59:21",
+    "last_seen": "2025-12-09T10:59:21"
+  },
+  "e5f9b2ffb6849b46564beb0c0c760c0e": {
+    "pattern_id": "e5f9b2ffb6849b46564beb0c0c760c0e",
+    "error_name": "curl_exec_common.php_line86_e5f9b2",
+    "signature": "curl_exec() /data/project/crm-think-admin/app/common.php:86\ncurl() /data/project/crm-think-admin/app/common/service/BrandService.php:46\ngetList() /data/project/crm-think-admin/app/common/service/BrandService.php:58\ngetCacheAll() /data/project/crm-think-admin/app/admin/controller/Brand.php:29\nall() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Container.php:343\ninvokeArgs() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Container.php:343\ninvokeReflectMethod() /data/project/crm-think-admin/vendor/topthink/framework/src/think/route/dispatch/Controller.php:110\nthink\\route\\dispatch\\{closure}() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Pipeline.php:59\nthink\\{closure}() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Pipeline.php:66\nthen() /data/project/crm-think-admin/vendor/topthink/framework/src/think/route/dispatch/Controller.php:113\nexec() /data/project/crm-think-admin/vendor/topthink/framework/src/think/route/Dispatch.php:89\nrun() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Route.php:772\nthink\\{closure}() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Pipeline.php:59\nthink\\{closure}() /data/project/crm-think-admin/vendor/xiaodi/think-jwt/src/Middleware/Jwt.php:50\nhandle() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Middleware.php:142\ncall_user_func() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Middleware.php:142\nthink\\{closure}() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Pipeline.php:85\nthink\\{closure}() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Pipeline.php:66\nthen() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Route.php:773\ndispatch() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Http.php:216",
+    "created_at": "2026-03-09T08:59:10.825195",
+    "total_occurrences": 2,
+    "first_seen": "2025-12-09T11:26:40",
+    "last_seen": "2025-12-11T09:16:21"
+  },
+  "cdcebdcfbd40fd58d011833f037a08b8": {
+    "pattern_id": "cdcebdcfbd40fd58d011833f037a08b8",
+    "error_name": "__clone_unknown_line0_cdcebd",
+    "signature": "__clone() unknown:0\n???() /data/project/kmproject/application/library/PHPExcel/Style/Supervisor.php:126\n__clone() unknown:0\n???() /data/project/kmproject/application/library/PHPExcel/Style/Supervisor.php:126\n__clone() unknown:0\n???() /data/project/kmproject/application/library/PHPExcel/Style/Supervisor.php:126\n__clone() unknown:0\n???() /data/project/kmproject/application/library/PHPExcel/Style.php:422\napplyFromArray() /data/project/kmproject/application/library/PHPExcel/Style/Alignment.php:215\nsetHorizontal() /data/project/kmproject/application/library/Comm/Tools.php:2417\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Admin/controllers/Order.php:641\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.839998",
+    "total_occurrences": 1,
+    "first_seen": "2025-12-09T15:34:02",
+    "last_seen": "2025-12-09T15:34:02"
+  },
+  "d81cefa146704f45ee0217a044039c9a": {
+    "pattern_id": "d81cefa146704f45ee0217a044039c9a",
+    "error_name": "getHashCode_Style.php_line638_d81cef",
+    "signature": "getHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:638\ngetHashCode() /data/project/kmproject/application/library/PHPExcel.php:901\ngetCellXfByHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:425\napplyFromArray() /data/project/kmproject/application/library/PHPExcel/Style/Alignment.php:215\nsetHorizontal() /data/project/kmproject/application/library/Comm/Tools.php:2417\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Admin/controllers/Order.php:641\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.854537",
+    "total_occurrences": 2,
+    "first_seen": "2025-12-09T15:34:04",
+    "last_seen": "2026-01-29T00:30:34"
+  },
+  "e41c96d1ce79512c5b3540f6c8ebd02c": {
+    "pattern_id": "e41c96d1ce79512c5b3540f6c8ebd02c",
+    "error_name": "getHashCode_Style.php_line642_e41c96",
+    "signature": "getHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:642\ngetHashCode() /data/project/kmproject/application/library/PHPExcel.php:901\ngetCellXfByHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:425\napplyFromArray() /data/project/kmproject/application/library/PHPExcel/Style/Alignment.php:215\nsetHorizontal() /data/project/kmproject/application/library/Comm/Tools.php:2417\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Admin/controllers/Order.php:641\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.868552",
+    "total_occurrences": 1,
+    "first_seen": "2025-12-09T15:34:06",
+    "last_seen": "2025-12-09T15:34:06"
+  },
+  "04dd73386a71ea30c0c007b57aed4e75": {
+    "pattern_id": "04dd73386a71ea30c0c007b57aed4e75",
+    "error_name": "get_object_vars_Supervisor.php_line123_04dd73",
+    "signature": "get_object_vars() /data/project/kmproject/application/library/PHPExcel/Style/Supervisor.php:123\n__clone() unknown:0\n???() /data/project/kmproject/application/library/PHPExcel/Style/Supervisor.php:126\n__clone() unknown:0\n???() /data/project/kmproject/application/library/PHPExcel/Style/Supervisor.php:126\n__clone() unknown:0\n???() /data/project/kmproject/application/library/PHPExcel/Style/Supervisor.php:126\n__clone() unknown:0\n???() /data/project/kmproject/application/library/PHPExcel/Style.php:422\napplyFromArray() /data/project/kmproject/application/library/PHPExcel/Style/Alignment.php:215\nsetHorizontal() /data/project/kmproject/application/library/Comm/Tools.php:2417\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Admin/controllers/Order.php:641\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.883526",
+    "total_occurrences": 2,
+    "first_seen": "2025-12-09T15:34:06",
+    "last_seen": "2026-01-29T00:30:50"
+  },
+  "be3bd501af7081dca75067166f753147": {
+    "pattern_id": "be3bd501af7081dca75067166f753147",
+    "error_name": "md5_Border.php_line290_be3bd5",
+    "signature": "md5() /data/project/kmproject/application/library/PHPExcel/Style/Border.php:290\ngetHashCode() /data/project/kmproject/application/library/PHPExcel/Style/Borders.php:415\ngetHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:638\ngetHashCode() /data/project/kmproject/application/library/PHPExcel.php:901\ngetCellXfByHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:425\napplyFromArray() /data/project/kmproject/application/library/PHPExcel/Style/Alignment.php:215\nsetHorizontal() /data/project/kmproject/application/library/Comm/Tools.php:2417\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Admin/controllers/Order.php:641\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.897841",
+    "total_occurrences": 1,
+    "first_seen": "2025-12-09T15:34:06",
+    "last_seen": "2025-12-09T15:34:06"
+  },
+  "d12f8ab74b0d83833987680c6a40e4ab": {
+    "pattern_id": "d12f8ab74b0d83833987680c6a40e4ab",
+    "error_name": "query_Db.php_line72_d12f8a",
+    "signature": "query() /data/project/kmproject/application/library/Comm/Db.php:72\nquery() /data/project/kmproject/application/library/Comm/Db.php:99\ngetAll() /data/project/kmproject/application/library/Abstract/M.php:983\nfindAll() /data/project/kmproject/application/models/Business/Sms/MultiBusiness.php:75\nSmsShow() /data/project/kmproject/application/modules/Admin/controllers/Multi.php:49\nmultilogAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.914453",
+    "total_occurrences": 205,
+    "first_seen": "2025-12-12T13:29:33",
+    "last_seen": "2025-12-12T14:24:23"
+  },
+  "f89d60c60ccbd40b16bd4d23289d902f": {
+    "pattern_id": "f89d60c60ccbd40b16bd4d23289d902f",
+    "error_name": "query_Db.php_line72_f89d60",
+    "signature": "query() /data/project/kmproject/application/library/Comm/Db.php:72\nquery() /data/project/kmproject/application/library/Comm/Db.php:99\ngetAll() /data/project/kmproject/application/library/Abstract/M.php:983\nfindAll() /data/project/kmproject/application/models/Business/Order/OrderBusiness.php:2266\ndelBlacklist() /data/project/kmproject/application/modules/Admin/controllers/Sms.php:222\najaxOrderAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.937662",
+    "total_occurrences": 2,
+    "first_seen": "2025-12-12T15:00:53",
+    "last_seen": "2026-01-25T04:50:27"
+  },
+  "b2dee6a2e37d8fb89baea24af1345a63": {
+    "pattern_id": "b2dee6a2e37d8fb89baea24af1345a63",
+    "error_name": "query_Db.php_line72_b2dee6",
+    "signature": "query() /data/project/kmproject/application/library/Comm/Db.php:72\nquery() /data/project/kmproject/application/library/Comm/Db.php:99\ngetAll() /data/project/kmproject/application/library/Abstract/M.php:983\nfindAll() /data/project/kmproject/application/models/Business/Order/OrderBusiness.php:712\ngetOrderListByQt() /data/project/kmproject/application/modules/Qtadmin/controllers/Order.php:194\ndetailsAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:10.953538",
+    "total_occurrences": 1,
+    "first_seen": "2025-12-17T14:57:04",
+    "last_seen": "2025-12-17T14:57:04"
+  },
+  "2e6b5ac2e014d2a27a7804595fdebd66": {
+    "pattern_id": "2e6b5ac2e014d2a27a7804595fdebd66",
+    "error_name": "execute_PDOConnection.php_line771_2e6b5a",
+    "signature": "execute() /data/project/crm-think-admin/vendor/topthink/think-orm/src/db/PDOConnection.php:771\ngetPDOStatement() /data/project/crm-think-admin/vendor/topthink/think-orm/src/db/PDOConnection.php:1132\nvalue() /data/project/crm-think-admin/vendor/topthink/think-orm/src/db/BaseQuery.php:263\nvalue() /data/project/crm-think-admin/app/common/service/AutomationService.php:725\naddPlanInfo() /data/project/crm-think-admin/app/common/service/CustomerService.php:1857\ndistribute() /data/project/crm-think-admin/app/admin/controller/Customer.php:780\ndistribute() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Container.php:343\ninvokeArgs() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Container.php:343\ninvokeReflectMethod() /data/project/crm-think-admin/vendor/topthink/framework/src/think/route/dispatch/Controller.php:110\nthink\\route\\dispatch\\{closure}() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Pipeline.php:59\nthink\\{closure}() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Pipeline.php:66\nthen() /data/project/crm-think-admin/vendor/topthink/framework/src/think/route/dispatch/Controller.php:113\nexec() /data/project/crm-think-admin/vendor/topthink/framework/src/think/route/Dispatch.php:89\nrun() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Route.php:772\nthink\\{closure}() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Pipeline.php:59\nthink\\{closure}() /data/project/crm-think-admin/vendor/xiaodi/think-jwt/src/Middleware/Jwt.php:50\nhandle() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Middleware.php:142\ncall_user_func() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Middleware.php:142\nthink\\{closure}() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Pipeline.php:85\nthink\\{closure}() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Pipeline.php:66",
+    "created_at": "2026-03-09T08:59:10.970748",
+    "total_occurrences": 2,
+    "first_seen": "2025-12-23T09:46:49",
+    "last_seen": "2025-12-23T09:47:08"
+  },
+  "19939e3fe03786a5763c34fcb4a2f62a": {
+    "pattern_id": "19939e3fe03786a5763c34fcb4a2f62a",
+    "error_name": "toArray_Conversion.php_line335_19939e",
+    "signature": "toArray() /data/project/crm-think-admin/vendor/topthink/think-orm/src/model/concern/Conversion.php:335\njsonSerialize() /data/project/crm-think-admin/vendor/topthink/framework/src/think/response/Json.php:47\njson_encode() /data/project/crm-think-admin/vendor/topthink/framework/src/think/response/Json.php:47\noutput() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Response.php:385\ngetContent() /data/project/crm-think-admin/vendor/topthink/think-trace/src/TraceDebug.php:75\nhandle() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Middleware.php:142\ncall_user_func() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Middleware.php:142\nthink\\{closure}() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Pipeline.php:85\nthink\\{closure}() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Pipeline.php:66\nthen() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Http.php:207\nrunWithRequest() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Http.php:170\nrun() /data/project/crm-think-admin/public/index.php:20",
+    "created_at": "2026-03-09T08:59:10.988126",
+    "total_occurrences": 1,
+    "first_seen": "2025-12-26T13:40:02",
+    "last_seen": "2025-12-26T13:40:02"
+  },
+  "726adeec637dcd025c9795c80646bc46": {
+    "pattern_id": "726adeec637dcd025c9795c80646bc46",
+    "error_name": "curl_exec_Mw.php_line312_726ade",
+    "signature": "curl_exec() /data/project/message/application/library/Helper/Sms/Mw.php:312\npostCurl() /data/project/message/application/library/Helper/Sms/Mw.php:269\nrequest() /data/project/message/application/library/Helper/Sms/Mw.php:64\nsingleSend() /data/project/message/application/models/Business/Message/Channel/ShortMessageChannelBusiness.php:79\nsend() /data/project/message/application/models/Business/Message/MessageChannelBusiness.php:77\nsendSingleMessage() /data/project/message/application/models/Business/Message/MessageBusiness.php:184\nsend() /data/project/message/application/controllers/Message.php:61\nsendShortMessageAction() /data/project/message/index.php:25\nrun() /data/project/message/index.php:25",
+    "created_at": "2026-03-09T08:59:11.005006",
+    "total_occurrences": 5,
+    "first_seen": "2025-12-27T14:54:28",
+    "last_seen": "2026-01-31T11:24:24"
+  },
+  "b868af299d041f14a5c369fb82f898fb": {
+    "pattern_id": "b868af299d041f14a5c369fb82f898fb",
+    "error_name": "query_Db.php_line72_b868af",
+    "signature": "query() /data/project/kmproject/application/library/Comm/Db.php:72\nquery() /data/project/kmproject/application/library/Comm/Db.php:246\nupdate() /data/project/kmproject/application/library/Abstract/M.php:1229\nupdate() /data/project/kmproject/application/modules/Api/controllers/Api.php:592\nsendBrandCarAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:11.021908",
+    "total_occurrences": 25,
+    "first_seen": "2025-12-28T03:10:03",
+    "last_seen": "2026-01-28T03:11:00"
+  },
+  "bd3ed92f679ee92af5e9337b57a413ea": {
+    "pattern_id": "bd3ed92f679ee92af5e9337b57a413ea",
+    "error_name": "query_Db.php_line72_bd3ed9",
+    "signature": "query() /data/project/kmproject/application/library/Comm/Db.php:72\nquery() /data/project/kmproject/application/library/Comm/Db.php:99\ngetAll() /data/project/kmproject/application/library/Abstract/M.php:983\nfindAll() /data/project/kmproject/application/library/Abstract/M.php:999\nfindOne() /data/project/kmproject/application/modules/Api/controllers/Api.php:758\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:11.037906",
+    "total_occurrences": 1804,
+    "first_seen": "2025-12-28T03:25:05",
+    "last_seen": "2026-01-28T03:38:44"
+  },
+  "633e6c1cf2aa1b363287457888685bd8": {
+    "pattern_id": "633e6c1cf2aa1b363287457888685bd8",
+    "error_name": "filterDangerousContent_Db.php_line179_633e6c",
+    "signature": "filterDangerousContent() /data/project/kmproject/application/library/Comm/Db.php:179\nescape_str() /data/project/kmproject/application/library/Abstract/M.php:1899\nescape() /data/project/kmproject/application/library/Abstract/M.php:448\n_where() /data/project/kmproject/application/library/Abstract/M.php:408\nwhere() /data/project/kmproject/application/modules/Api/controllers/Api.php:758\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:11.054382",
+    "total_occurrences": 4,
+    "first_seen": "2025-12-28T03:25:10",
+    "last_seen": "2026-01-28T03:37:08"
+  },
+  "957504105ce1ced87c8bf5cf74f5aa58": {
+    "pattern_id": "957504105ce1ced87c8bf5cf74f5aa58",
+    "error_name": "getConfig_AppAdapter.php_line20_957504",
+    "signature": "getConfig() /data/project/kmproject/application/library/Comm/AppAdapter.php:20\ngetModules() /data/project/kmproject/application/library/Comm/AppAdapter.php:303\nisAdminModules() /data/project/kmproject/application/library/Comm/Db.php:73\nquery() /data/project/kmproject/application/library/Comm/Db.php:99\ngetAll() /data/project/kmproject/application/library/Abstract/M.php:983\nfindAll() /data/project/kmproject/application/library/Abstract/M.php:999\nfindOne() /data/project/kmproject/application/modules/Api/controllers/Api.php:758\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:11.071974",
+    "total_occurrences": 1,
+    "first_seen": "2025-12-28T03:25:23",
+    "last_seen": "2025-12-28T03:25:23"
+  },
+  "2b0c9564e532375a23c6b4184d6e7e47": {
+    "pattern_id": "2b0c9564e532375a23c6b4184d6e7e47",
+    "error_name": "fetch_assoc_Db.php_line101_2b0c95",
+    "signature": "fetch_assoc() /data/project/kmproject/application/library/Comm/Db.php:101\ngetAll() /data/project/kmproject/application/library/Abstract/M.php:983\nfindAll() /data/project/kmproject/application/library/Abstract/M.php:999\nfindOne() /data/project/kmproject/application/modules/Api/controllers/Api.php:758\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:11.089180",
+    "total_occurrences": 4,
+    "first_seen": "2025-12-28T03:25:37",
+    "last_seen": "2026-01-28T03:32:06"
+  },
+  "cd982ef768e5dc80223a42f184524eb8": {
+    "pattern_id": "cd982ef768e5dc80223a42f184524eb8",
+    "error_name": "query_Db.php_line72_cd982e",
+    "signature": "query() /data/project/kmproject/application/library/Comm/Db.php:72\nquery() /data/project/kmproject/application/library/Comm/Db.php:267\nsave() /data/project/kmproject/application/library/Abstract/M.php:1152\ninsert() /data/project/kmproject/application/modules/Api/controllers/Api.php:776\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:11.106910",
+    "total_occurrences": 11,
+    "first_seen": "2025-12-28T03:25:52",
+    "last_seen": "2026-01-28T03:37:40"
+  },
+  "c6bec0cb57b269f6a466e6c02fdedc0b": {
+    "pattern_id": "c6bec0cb57b269f6a466e6c02fdedc0b",
+    "error_name": "isAdminModules_Db.php_line73_c6bec0",
+    "signature": "isAdminModules() /data/project/kmproject/application/library/Comm/Db.php:73\nquery() /data/project/kmproject/application/library/Comm/Db.php:99\ngetAll() /data/project/kmproject/application/library/Abstract/M.php:983\nfindAll() /data/project/kmproject/application/library/Abstract/M.php:999\nfindOne() /data/project/kmproject/application/modules/Api/controllers/Api.php:758\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:11.127487",
+    "total_occurrences": 1,
+    "first_seen": "2025-12-28T03:27:05",
+    "last_seen": "2025-12-28T03:27:05"
+  },
+  "fad289b8e402a048d125437a797fe6bd": {
+    "pattern_id": "fad289b8e402a048d125437a797fe6bd",
+    "error_name": "_where_M.php_line408_fad289",
+    "signature": "_where() /data/project/kmproject/application/library/Abstract/M.php:408\nwhere() /data/project/kmproject/application/modules/Api/controllers/Api.php:758\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:11.143832",
+    "total_occurrences": 3,
+    "first_seen": "2025-12-28T03:27:09",
+    "last_seen": "2026-01-28T03:35:15"
+  },
+  "15021011fe1e560294cb831db266a8f0": {
+    "pattern_id": "15021011fe1e560294cb831db266a8f0",
+    "error_name": "filterDangerousContent_M.php_line1898_150210",
+    "signature": "filterDangerousContent() /data/project/kmproject/application/library/Abstract/M.php:1898\nescape() /data/project/kmproject/application/library/Abstract/M.php:448\n_where() /data/project/kmproject/application/library/Abstract/M.php:408\nwhere() /data/project/kmproject/application/modules/Api/controllers/Api.php:758\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:11.160845",
+    "total_occurrences": 1,
+    "first_seen": "2025-12-28T03:27:33",
+    "last_seen": "2025-12-28T03:27:33"
+  },
+  "18a6594a1cdadf435da5d8866c6ebd2f": {
+    "pattern_id": "18a6594a1cdadf435da5d8866c6ebd2f",
+    "error_name": "findAll_M.php_line999_18a659",
+    "signature": "findAll() /data/project/kmproject/application/library/Abstract/M.php:999\nfindOne() /data/project/kmproject/application/modules/Api/controllers/Api.php:758\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:11.178146",
+    "total_occurrences": 3,
+    "first_seen": "2025-12-28T03:28:08",
+    "last_seen": "2025-12-28T03:36:03"
+  },
+  "8e401baf67eb4d3df41fbe2f92488c39": {
+    "pattern_id": "8e401baf67eb4d3df41fbe2f92488c39",
+    "error_name": "getDbRead_M.php_line1896_8e401b",
+    "signature": "getDbRead() /data/project/kmproject/application/library/Abstract/M.php:1896\nescape() /data/project/kmproject/application/library/Abstract/M.php:476\n_where() /data/project/kmproject/application/library/Abstract/M.php:408\nwhere() /data/project/kmproject/application/modules/Api/controllers/Api.php:758\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:11.194827",
+    "total_occurrences": 1,
+    "first_seen": "2025-12-28T03:28:21",
+    "last_seen": "2025-12-28T03:28:21"
+  },
+  "46ecb4b67e39ccf9f96fc01e26bd95d9": {
+    "pattern_id": "46ecb4b67e39ccf9f96fc01e26bd95d9",
+    "error_name": "_compile_select_M.php_line979_46ecb4",
+    "signature": "_compile_select() /data/project/kmproject/application/library/Abstract/M.php:979\nfindAll() /data/project/kmproject/application/library/Abstract/M.php:999\nfindOne() /data/project/kmproject/application/modules/Api/controllers/Api.php:758\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:11.211762",
+    "total_occurrences": 8,
+    "first_seen": "2025-12-28T03:28:23",
+    "last_seen": "2026-01-28T03:33:52"
+  },
+  "08f3b0d62483eb014e51e60a0d29f0c6": {
+    "pattern_id": "08f3b0d62483eb014e51e60a0d29f0c6",
+    "error_name": "array_walk_recursive_Db.php_line105_08f3b0",
+    "signature": "array_walk_recursive() /data/project/kmproject/application/library/Comm/Db.php:105\ngetAll() /data/project/kmproject/application/library/Abstract/M.php:983\nfindAll() /data/project/kmproject/application/modules/Api/controllers/Api.php:727\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:11.229247",
+    "total_occurrences": 2,
+    "first_seen": "2025-12-28T03:28:37",
+    "last_seen": "2026-01-28T03:37:46"
+  },
+  "192851d9f6517f8b60d1e734a50e8391": {
+    "pattern_id": "192851d9f6517f8b60d1e734a50e8391",
+    "error_name": "is_dir_Log.php_line172_192851",
+    "signature": "is_dir() /data/project/kmproject/application/library/Comm/Log.php:172\nwriteLog() /data/project/kmproject/application/library/Comm/Log.php:108\ntrace() /data/project/kmproject/application/modules/Api/controllers/Api.php:818\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:11.244927",
+    "total_occurrences": 1,
+    "first_seen": "2025-12-28T03:28:37",
+    "last_seen": "2025-12-28T03:28:37"
+  },
+  "9f21bd153f29bf84aa0e509926dc3192": {
+    "pattern_id": "9f21bd153f29bf84aa0e509926dc3192",
+    "error_name": "fetch_assoc_Db.php_line101_9f21bd",
+    "signature": "fetch_assoc() /data/project/kmproject/application/library/Comm/Db.php:101\ngetAll() /data/project/kmproject/application/library/Abstract/M.php:983\nfindAll() /data/project/kmproject/application/modules/Api/controllers/Api.php:727\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:11.263019",
+    "total_occurrences": 2,
+    "first_seen": "2025-12-28T03:29:15",
+    "last_seen": "2025-12-28T03:35:05"
+  },
+  "251587f36b6e7cbaf9c88278bf40c446": {
+    "pattern_id": "251587f36b6e7cbaf9c88278bf40c446",
+    "error_name": "array_walk_recursive_Db.php_line105_251587",
+    "signature": "array_walk_recursive() /data/project/kmproject/application/library/Comm/Db.php:105\ngetAll() /data/project/kmproject/application/library/Abstract/M.php:983\nfindAll() /data/project/kmproject/application/library/Abstract/M.php:999\nfindOne() /data/project/kmproject/application/modules/Api/controllers/Api.php:758\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:11.281400",
+    "total_occurrences": 1,
+    "first_seen": "2025-12-28T03:29:47",
+    "last_seen": "2025-12-28T03:29:47"
+  },
+  "cb05d6ee2f797d786926de4993af1972": {
+    "pattern_id": "cb05d6ee2f797d786926de4993af1972",
+    "error_name": "query_Db.php_line99_cb05d6",
+    "signature": "query() /data/project/kmproject/application/library/Comm/Db.php:99\ngetAll() /data/project/kmproject/application/library/Abstract/M.php:983\nfindAll() /data/project/kmproject/application/library/Abstract/M.php:999\nfindOne() /data/project/kmproject/application/modules/Api/controllers/Api.php:758\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:11.299152",
+    "total_occurrences": 1,
+    "first_seen": "2025-12-28T03:29:53",
+    "last_seen": "2025-12-28T03:29:53"
+  },
+  "4e4f0b5188957bff92f7d035ed2114a8": {
+    "pattern_id": "4e4f0b5188957bff92f7d035ed2114a8",
+    "error_name": "field_Api.php_line758_4e4f0b",
+    "signature": "field() /data/project/kmproject/application/modules/Api/controllers/Api.php:758\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:11.317133",
+    "total_occurrences": 1,
+    "first_seen": "2025-12-28T03:30:26",
+    "last_seen": "2025-12-28T03:30:26"
+  },
+  "8b3bebd7e7d77601bea8e20fdce5b68b": {
+    "pattern_id": "8b3bebd7e7d77601bea8e20fdce5b68b",
+    "error_name": "checkInputs_Db.php_line285_8b3beb",
+    "signature": "checkInputs() /data/project/kmproject/application/library/Comm/Db.php:285\ncheckInputs() /data/project/kmproject/application/library/Comm/Db.php:259\nsave() /data/project/kmproject/application/library/Abstract/M.php:1152\ninsert() /data/project/kmproject/application/modules/Api/controllers/Api.php:776\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:11.334452",
+    "total_occurrences": 1,
+    "first_seen": "2025-12-28T03:30:37",
+    "last_seen": "2025-12-28T03:30:37"
+  },
+  "543f4f6e77f0154cafd49c8e7e310413": {
+    "pattern_id": "543f4f6e77f0154cafd49c8e7e310413",
+    "error_name": "query_Db.php_line72_543f4f",
+    "signature": "query() /data/project/kmproject/application/library/Comm/Db.php:72\nquery() /data/project/kmproject/application/library/Comm/Db.php:99\ngetAll() /data/project/kmproject/application/library/Abstract/M.php:983\nfindAll() /data/project/kmproject/application/modules/Api/controllers/Api.php:727\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:11.351721",
+    "total_occurrences": 3,
+    "first_seen": "2025-12-28T03:30:45",
+    "last_seen": "2026-01-28T03:37:17"
+  },
+  "7862931e16c3c9256e84e9f4ada31072": {
+    "pattern_id": "7862931e16c3c9256e84e9f4ada31072",
+    "error_name": "preg_replace_M.php_line1668_786293",
+    "signature": "preg_replace() /data/project/kmproject/application/library/Abstract/M.php:1668\n_protect_identifiers() /data/project/kmproject/application/library/Abstract/M.php:472\n_where() /data/project/kmproject/application/library/Abstract/M.php:408\nwhere() /data/project/kmproject/application/modules/Api/controllers/Api.php:758\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:11.369907",
+    "total_occurrences": 1,
+    "first_seen": "2025-12-28T03:31:11",
+    "last_seen": "2025-12-28T03:31:11"
+  },
+  "a9a5f3725201817cfd26bb5ae4fa23c9": {
+    "pattern_id": "a9a5f3725201817cfd26bb5ae4fa23c9",
+    "error_name": "getHttpHost_AppAdapter.php_line18_a9a5f3",
+    "signature": "getHttpHost() /data/project/kmproject/application/library/Comm/AppAdapter.php:18\ngetModules() /data/project/kmproject/application/library/Comm/AppAdapter.php:303\nisAdminModules() /data/project/kmproject/application/library/Comm/Db.php:73\nquery() /data/project/kmproject/application/library/Comm/Db.php:99\ngetAll() /data/project/kmproject/application/library/Abstract/M.php:983\nfindAll() /data/project/kmproject/application/library/Abstract/M.php:999\nfindOne() /data/project/kmproject/application/modules/Api/controllers/Api.php:758\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:11.388612",
+    "total_occurrences": 1,
+    "first_seen": "2025-12-28T03:31:21",
+    "last_seen": "2025-12-28T03:31:21"
+  },
+  "f394dbef3d507df8e0ffdc45a26bea99": {
+    "pattern_id": "f394dbef3d507df8e0ffdc45a26bea99",
+    "error_name": "trim_M.php_line152_f394db",
+    "signature": "trim() /data/project/kmproject/application/library/Abstract/M.php:152\nfield() /data/project/kmproject/application/modules/Api/controllers/Api.php:758\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:11.410694",
+    "total_occurrences": 1,
+    "first_seen": "2025-12-28T03:32:07",
+    "last_seen": "2025-12-28T03:32:07"
+  },
+  "225ca4309ba836ae01e10e815d8ba44e": {
+    "pattern_id": "225ca4309ba836ae01e10e815d8ba44e",
+    "error_name": "escape_M.php_line476_225ca4",
+    "signature": "escape() /data/project/kmproject/application/library/Abstract/M.php:476\n_where() /data/project/kmproject/application/library/Abstract/M.php:408\nwhere() /data/project/kmproject/application/modules/Api/controllers/Api.php:758\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:11.430040",
+    "total_occurrences": 1,
+    "first_seen": "2025-12-28T03:32:23",
+    "last_seen": "2025-12-28T03:32:23"
+  },
+  "c736c640a3a52ca27fe992673339858a": {
+    "pattern_id": "c736c640a3a52ca27fe992673339858a",
+    "error_name": "getModules_AppAdapter.php_line303_c736c6",
+    "signature": "getModules() /data/project/kmproject/application/library/Comm/AppAdapter.php:303\nisAdminModules() /data/project/kmproject/application/library/Comm/Db.php:73\nquery() /data/project/kmproject/application/library/Comm/Db.php:99\ngetAll() /data/project/kmproject/application/library/Abstract/M.php:983\nfindAll() /data/project/kmproject/application/library/Abstract/M.php:999\nfindOne() /data/project/kmproject/application/modules/Api/controllers/Api.php:758\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:11.449214",
+    "total_occurrences": 1,
+    "first_seen": "2025-12-28T03:33:10",
+    "last_seen": "2025-12-28T03:33:10"
+  },
+  "0290654af35c8e658763f43625abe0bd": {
+    "pattern_id": "0290654af35c8e658763f43625abe0bd",
+    "error_name": "query_Db.php_line72_029065",
+    "signature": "query() /data/project/kmproject/application/library/Comm/Db.php:72\nquery() /data/project/kmproject/application/library/Comm/Db.php:99\ngetAll() /data/project/kmproject/application/library/Abstract/M.php:983\nfindAll() /data/project/kmproject/application/library/Abstract/M.php:999\nfindOne() /data/project/kmproject/application/models/Mod/OsCarTypeNew.php:41\ngetPriceByCarId() /data/project/kmproject/application/modules/Api/controllers/Api.php:786\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:11.468666",
+    "total_occurrences": 4,
+    "first_seen": "2025-12-28T03:34:10",
+    "last_seen": "2026-01-28T03:38:40"
+  },
+  "ba585b4e7a73f1c2d43fd49431ff9b5a": {
+    "pattern_id": "ba585b4e7a73f1c2d43fd49431ff9b5a",
+    "error_name": "_reset_run_M.php_line1599_ba585b",
+    "signature": "_reset_run() /data/project/kmproject/application/library/Abstract/M.php:1599\n_reset_select() /data/project/kmproject/application/library/Abstract/M.php:985\nfindAll() /data/project/kmproject/application/library/Abstract/M.php:999\nfindOne() /data/project/kmproject/application/modules/Api/controllers/Api.php:758\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:11.485554",
+    "total_occurrences": 3,
+    "first_seen": "2025-12-28T03:34:22",
+    "last_seen": "2026-01-28T03:37:24"
+  },
+  "3cd32a425b0b44cb9794981d319c3f8e": {
+    "pattern_id": "3cd32a425b0b44cb9794981d319c3f8e",
+    "error_name": "real_escape_string_Db.php_line181_3cd32a",
+    "signature": "real_escape_string() /data/project/kmproject/application/library/Comm/Db.php:181\nescape_str() /data/project/kmproject/application/library/Abstract/M.php:1899\nescape() /data/project/kmproject/application/library/Abstract/M.php:448\n_where() /data/project/kmproject/application/library/Abstract/M.php:408\nwhere() /data/project/kmproject/application/modules/Api/controllers/Api.php:758\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:11.506340",
+    "total_occurrences": 2,
+    "first_seen": "2025-12-28T03:35:38",
+    "last_seen": "2026-01-28T03:31:05"
+  },
+  "2baa7fe59a11d05093e9d6e20e89dabc": {
+    "pattern_id": "2baa7fe59a11d05093e9d6e20e89dabc",
+    "error_name": "stripos_Db.php_line214_2baa7f",
+    "signature": "stripos() /data/project/kmproject/application/library/Comm/Db.php:214\nfilterDangerousContent() /data/project/kmproject/application/library/Comm/Db.php:179\nescape_str() /data/project/kmproject/application/library/Abstract/M.php:1902\nescape() /data/project/kmproject/application/library/Abstract/M.php:478\n_where() /data/project/kmproject/application/library/Abstract/M.php:408\nwhere() /data/project/kmproject/application/modules/Api/controllers/Api.php:758\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:11.524761",
+    "total_occurrences": 1,
+    "first_seen": "2025-12-28T03:35:57",
+    "last_seen": "2025-12-28T03:35:57"
+  },
+  "f9dfeb43fd1006e2dfee2b53a7d867ba": {
+    "pattern_id": "f9dfeb43fd1006e2dfee2b53a7d867ba",
+    "error_name": "_limit_M.php_line1478_f9dfeb",
+    "signature": "_limit() /data/project/kmproject/application/library/Abstract/M.php:1478\n_compile_select() /data/project/kmproject/application/library/Abstract/M.php:979\nfindAll() /data/project/kmproject/application/library/Abstract/M.php:999\nfindOne() /data/project/kmproject/application/modules/Api/controllers/Api.php:758\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:11.545730",
+    "total_occurrences": 2,
+    "first_seen": "2025-12-28T03:36:31",
+    "last_seen": "2026-01-28T03:36:41"
+  },
+  "da2a0119d8b0b8bd64f5ac6179018b9b": {
+    "pattern_id": "da2a0119d8b0b8bd64f5ac6179018b9b",
+    "error_name": "getAll_M.php_line983_da2a01",
+    "signature": "getAll() /data/project/kmproject/application/library/Abstract/M.php:983\nfindAll() /data/project/kmproject/application/library/Abstract/M.php:999\nfindOne() /data/project/kmproject/application/modules/Api/controllers/Api.php:758\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:11.564438",
+    "total_occurrences": 2,
+    "first_seen": "2025-12-28T03:36:37",
+    "last_seen": "2025-12-28T03:36:59"
+  },
+  "1e1347f9d00c21e33b957610d7929626": {
+    "pattern_id": "1e1347f9d00c21e33b957610d7929626",
+    "error_name": "sscanf_CacheBase.php_line239_1e1347",
+    "signature": "sscanf() /data/project/kmproject/application/library/PHPExcel/CachedObjectStorage/CacheBase.php:239\ngetCurrentColumn() /data/project/kmproject/application/library/PHPExcel/Cell.php:160\ngetColumn() /data/project/kmproject/application/library/PHPExcel/Writer/Excel5/Worksheet.php:412\nclose() /data/project/kmproject/application/library/PHPExcel/Writer/Excel5.php:187\nsave() /data/project/kmproject/application/library/Comm/Tools.php:2450\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Qtadmin/controllers/Order.php:350\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:11.583296",
+    "total_occurrences": 1,
+    "first_seen": "2025-12-29T22:41:04",
+    "last_seen": "2025-12-29T22:41:04"
+  },
+  "60c6e8404fbf65f559934da6f7ee9df5": {
+    "pattern_id": "60c6e8404fbf65f559934da6f7ee9df5",
+    "error_name": "sprintf_CacheBase.php_line186_60c6e8",
+    "signature": "sprintf() /data/project/kmproject/application/library/PHPExcel/CachedObjectStorage/CacheBase.php:186\ngetSortedCellList() /data/project/kmproject/application/library/PHPExcel/Worksheet.php:504\nsortCellCollection() /data/project/kmproject/application/library/PHPExcel/Worksheet.php:488\ngetCellCollection() /data/project/kmproject/application/library/PHPExcel/Writer/Excel5/Worksheet.php:409\nclose() /data/project/kmproject/application/library/PHPExcel/Writer/Excel5.php:187\nsave() /data/project/kmproject/application/library/Comm/Tools.php:2450\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Qtadmin/controllers/Order.php:350\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:11.601943",
+    "total_occurrences": 1,
+    "first_seen": "2025-12-29T23:54:13",
+    "last_seen": "2025-12-29T23:54:13"
+  },
+  "0042118f6f83e07fd73de5bf4dbd9420": {
+    "pattern_id": "0042118f6f83e07fd73de5bf4dbd9420",
+    "error_name": "query_Db.php_line72_004211",
+    "signature": "query() /data/project/kmproject/application/library/Comm/Db.php:72\nquery() /data/project/kmproject/application/library/Comm/Db.php:99\ngetAll() /data/project/kmproject/application/library/Abstract/M.php:983\nfindAll() /data/project/kmproject/application/models/Business/Statics/CarShowSaleOrderBusiness.php:461\ngetCarShowOrderBySaleDateRange() /data/project/kmproject/application/modules/Admin/controllers/Userlogin.php:386\nadminHomeAction() /data/project/kmproject/application/modules/Admin/controllers/Userlogin.php:60\nIndexAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:11.619270",
+    "total_occurrences": 1,
+    "first_seen": "2025-12-30T08:19:07",
+    "last_seen": "2025-12-30T08:19:07"
+  },
+  "83d561583070e25c879299cbb2e0d1a9": {
+    "pattern_id": "83d561583070e25c879299cbb2e0d1a9",
+    "error_name": "notifyCacheController_Cell.php_line265_83d561",
+    "signature": "notifyCacheController() /data/project/kmproject/application/library/PHPExcel/Cell.php:265\nsetValueExplicit() /data/project/kmproject/application/library/PHPExcel/Cell/DefaultValueBinder.php:63\nbindValue() /data/project/kmproject/application/library/PHPExcel/Cell.php:218\nsetValue() /data/project/kmproject/application/library/PHPExcel/Worksheet.php:1095\nsetCellValue() /data/project/kmproject/application/library/Comm/Tools.php:2416\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Admin/controllers/Order.php:641\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:11.638363",
+    "total_occurrences": 1,
+    "first_seen": "2026-01-01T17:33:28",
+    "last_seen": "2026-01-01T17:33:28"
+  },
+  "1c73ce3c732efd320a94d05c83f03c79": {
+    "pattern_id": "1c73ce3c732efd320a94d05c83f03c79",
+    "error_name": "md5_Border.php_line290_1c73ce",
+    "signature": "md5() /data/project/kmproject/application/library/PHPExcel/Style/Border.php:290\ngetHashCode() /data/project/kmproject/application/library/PHPExcel/Style/Borders.php:417\ngetHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:638\ngetHashCode() /data/project/kmproject/application/library/PHPExcel.php:901\ngetCellXfByHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:425\napplyFromArray() /data/project/kmproject/application/library/PHPExcel/Style/Alignment.php:215\nsetHorizontal() /data/project/kmproject/application/library/Comm/Tools.php:2417\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Qtadmin/controllers/Order.php:350\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:11.656665",
+    "total_occurrences": 1,
+    "first_seen": "2026-01-02T10:22:52",
+    "last_seen": "2026-01-02T10:22:52"
+  },
+  "bc66f746e8ebff424a4b3d98022bcc10": {
+    "pattern_id": "bc66f746e8ebff424a4b3d98022bcc10",
+    "error_name": "exportPublic_OrderComBusiness.php_line80_bc66f7",
+    "signature": "exportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Qtadmin/controllers/Order.php:350\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:11.674926",
+    "total_occurrences": 1,
+    "first_seen": "2026-01-02T10:26:49",
+    "last_seen": "2026-01-02T10:26:49"
+  },
+  "1ba7d456e8263b9e3421941d7b2717b8": {
+    "pattern_id": "1ba7d456e8263b9e3421941d7b2717b8",
+    "error_name": "updateCacheData_Cell.php_line106_1ba7d4",
+    "signature": "updateCacheData() /data/project/kmproject/application/library/PHPExcel/Cell.php:106\nnotifyCacheController() /data/project/kmproject/application/library/PHPExcel/Cell.php:265\nsetValueExplicit() /data/project/kmproject/application/library/PHPExcel/Cell/DefaultValueBinder.php:63\nbindValue() /data/project/kmproject/application/library/PHPExcel/Cell.php:218\nsetValue() /data/project/kmproject/application/library/PHPExcel/Worksheet.php:1095\nsetCellValue() /data/project/kmproject/application/library/Comm/Tools.php:2416\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Qtadmin/controllers/Order.php:350\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:11.692785",
+    "total_occurrences": 1,
+    "first_seen": "2026-01-02T22:52:31",
+    "last_seen": "2026-01-02T22:52:31"
+  },
+  "4180d3e6287451a5a0f84d8542db5da8": {
+    "pattern_id": "4180d3e6287451a5a0f84d8542db5da8",
+    "error_name": "error_4180d3e6_4180d3",
+    "signature": "???() /data/project/kmproject/application/library/PHPExcel/Style/Supervisor.php:126\n__clone() unknown:0\n???() /data/project/kmproject/application/library/PHPExcel/Style/Supervisor.php:126\n__clone() unknown:0\n???() /data/project/kmproject/application/library/PHPExcel/Style.php:422\napplyFromArray() /data/project/kmproject/application/library/PHPExcel/Style/Alignment.php:215\nsetHorizontal() /data/project/kmproject/application/library/Comm/Tools.php:2417\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Qtadmin/controllers/Order.php:350\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:11.709630",
+    "total_occurrences": 1,
+    "first_seen": "2026-01-02T22:52:34",
+    "last_seen": "2026-01-02T22:52:34"
+  },
+  "4f39a46564503c54c3bbc265b4c86515": {
+    "pattern_id": "4f39a46564503c54c3bbc265b4c86515",
+    "error_name": "fputcsv_Tools.php_line4881_4f39a4",
+    "signature": "fputcsv() /data/project/kmproject/application/library/Comm/Tools.php:4881\nexportToExcel() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:76\nexportData() /data/project/kmproject/application/modules/Admin/controllers/Order.php:641\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:11.729414",
+    "total_occurrences": 1,
+    "first_seen": "2026-01-06T11:36:58",
+    "last_seen": "2026-01-06T11:36:58"
+  },
+  "3e275148920512a90cff24da0756d1bc": {
+    "pattern_id": "3e275148920512a90cff24da0756d1bc",
+    "error_name": "exportData_Order.php_line641_3e2751",
+    "signature": "exportData() /data/project/kmproject/application/modules/Admin/controllers/Order.php:641\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:11.745902",
+    "total_occurrences": 1,
+    "first_seen": "2026-01-06T11:39:59",
+    "last_seen": "2026-01-06T11:39:59"
+  },
+  "4842dbe2708875419cf272432c41674c": {
+    "pattern_id": "4842dbe2708875419cf272432c41674c",
+    "error_name": "unserialize_Driver.php_line260_4842db",
+    "signature": "unserialize() /data/project/crm-think-admin/vendor/topthink/framework/src/think/cache/Driver.php:260\nunserialize() /data/project/crm-think-admin/vendor/topthink/framework/src/think/cache/driver/File.php:139\nget() /data/project/crm-think-admin/vendor/topthink/framework/src/think/cache/Driver.php:116\npush() /data/project/crm-think-admin/vendor/topthink/framework/src/think/cache/Driver.php:142\nappend() /data/project/crm-think-admin/vendor/topthink/framework/src/think/cache/TagSet.php:73\nappend() /data/project/crm-think-admin/vendor/topthink/framework/src/think/cache/TagSet.php:56\nset() /data/project/crm-think-admin/vendor/xiaodi/think-jwt/src/Service/Manager.php:150\nsetCache() /data/project/crm-think-admin/vendor/xiaodi/think-jwt/src/Service/Manager.php:77\npushBlacklist() /data/project/crm-think-admin/vendor/xiaodi/think-jwt/src/Service/Manager.php:127\ndestroyToken() /data/project/crm-think-admin/app/admin/controller/Auth.php:34\nlogin() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Container.php:343\ninvokeArgs() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Container.php:343\ninvokeReflectMethod() /data/project/crm-think-admin/vendor/topthink/framework/src/think/route/dispatch/Controller.php:110\nthink\\route\\dispatch\\{closure}() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Pipeline.php:59\nthink\\{closure}() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Pipeline.php:66\nthen() /data/project/crm-think-admin/vendor/topthink/framework/src/think/route/dispatch/Controller.php:113\nexec() /data/project/crm-think-admin/vendor/topthink/framework/src/think/route/Dispatch.php:89\nrun() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Route.php:772\nthink\\{closure}() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Pipeline.php:59\nthink\\{closure}() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Pipeline.php:66",
+    "created_at": "2026-03-09T08:59:11.762807",
+    "total_occurrences": 1,
+    "first_seen": "2026-01-07T14:55:01",
+    "last_seen": "2026-01-07T14:55:01"
+  },
+  "228d10f12ffb70d9141ced5eba524556": {
+    "pattern_id": "228d10f12ffb70d9141ced5eba524556",
+    "error_name": "getOrderShowInfo_Order.php_line347_228d10",
+    "signature": "getOrderShowInfo() /data/project/kmproject/application/modules/Qtadmin/controllers/Order.php:347\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:11.787703",
+    "total_occurrences": 1,
+    "first_seen": "2026-01-09T14:06:39",
+    "last_seen": "2026-01-09T14:06:39"
+  },
+  "cf9c83fe66da6ce6ee70f8dc29b8fcc0": {
+    "pattern_id": "cf9c83fe66da6ce6ee70f8dc29b8fcc0",
+    "error_name": "setFileData_OrderComBusiness.php_line59_cf9c83",
+    "signature": "setFileData() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:59\nexportData() /data/project/kmproject/application/modules/Qtadmin/controllers/Order.php:350\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:11.806904",
+    "total_occurrences": 1,
+    "first_seen": "2026-01-09T14:07:56",
+    "last_seen": "2026-01-09T14:07:56"
+  },
+  "654174c1e43595353f165633b38f4dfb": {
+    "pattern_id": "654174c1e43595353f165633b38f4dfb",
+    "error_name": "exportAction_index.php_line25_654174",
+    "signature": "exportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:11.825217",
+    "total_occurrences": 1,
+    "first_seen": "2026-01-09T14:10:57",
+    "last_seen": "2026-01-09T14:10:57"
+  },
+  "24b66b351c9a1b519164287528d691e7": {
+    "pattern_id": "24b66b351c9a1b519164287528d691e7",
+    "error_name": "array_walk_recursive_Db.php_line105_24b66b",
+    "signature": "array_walk_recursive() /data/project/kmproject/application/library/Comm/Db.php:105\ngetAll() /data/project/kmproject/application/library/Abstract/M.php:983\nfindAll() /data/project/kmproject/application/models/Business/Order/OrderBusiness.php:4486\ngetTelcount() /data/project/kmproject/application/models/Business/Order/OrderBusiness.php:4404\ngetSighnum() /data/project/kmproject/application/models/Business/Order/OrderBusiness.php:955\ngetAreaManageListQt() /data/project/kmproject/application/modules/Qtadmin/controllers/Order.php:327\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:11.843583",
+    "total_occurrences": 1,
+    "first_seen": "2026-01-09T14:13:38",
+    "last_seen": "2026-01-09T14:13:38"
+  },
+  "46ade95367fe5021ba90d9be4b520b9f": {
+    "pattern_id": "46ade95367fe5021ba90d9be4b520b9f",
+    "error_name": "md5_Borders.php_line420_46ade9",
+    "signature": "md5() /data/project/kmproject/application/library/PHPExcel/Style/Borders.php:420\ngetHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:638\ngetHashCode() /data/project/kmproject/application/library/PHPExcel.php:901\ngetCellXfByHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:425\napplyFromArray() /data/project/kmproject/application/library/PHPExcel/Style/Alignment.php:215\nsetHorizontal() /data/project/kmproject/application/library/Comm/Tools.php:2417\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Admin/controllers/Order.php:641\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:11.863785",
+    "total_occurrences": 1,
+    "first_seen": "2026-01-09T14:59:27",
+    "last_seen": "2026-01-09T14:59:27"
+  },
+  "705e1a651b6b263f96957cf1a8be2294": {
+    "pattern_id": "705e1a651b6b263f96957cf1a8be2294",
+    "error_name": "get_object_vars_Supervisor.php_line123_705e1a",
+    "signature": "get_object_vars() /data/project/kmproject/application/library/PHPExcel/Style/Supervisor.php:123\n__clone() unknown:0\n???() /data/project/kmproject/application/library/PHPExcel/Style/Supervisor.php:126\n__clone() unknown:0\n???() /data/project/kmproject/application/library/PHPExcel/Style/Supervisor.php:126\n__clone() unknown:0\n???() /data/project/kmproject/application/library/PHPExcel/Style/Supervisor.php:126\n__clone() unknown:0\n???() /data/project/kmproject/application/library/PHPExcel/Style.php:422\napplyFromArray() /data/project/kmproject/application/library/PHPExcel/Style/Alignment.php:215\nsetHorizontal() /data/project/kmproject/application/library/Comm/Tools.php:2417\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Qtadmin/controllers/Order.php:350\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:11.884436",
+    "total_occurrences": 1,
+    "first_seen": "2026-01-13T14:47:05",
+    "last_seen": "2026-01-13T14:47:05"
+  },
+  "c116e8d7582e448b38389f3f3680671d": {
+    "pattern_id": "c116e8d7582e448b38389f3f3680671d",
+    "error_name": "getSortedCellList_Worksheet.php_line504_c116e8",
+    "signature": "getSortedCellList() /data/project/kmproject/application/library/PHPExcel/Worksheet.php:504\nsortCellCollection() /data/project/kmproject/application/library/PHPExcel/Worksheet.php:488\ngetCellCollection() /data/project/kmproject/application/library/PHPExcel/Writer/Excel5.php:164\nsave() /data/project/kmproject/application/library/Comm/Tools.php:2450\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Qtadmin/controllers/Order.php:350\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:11.904113",
+    "total_occurrences": 1,
+    "first_seen": "2026-01-13T14:47:08",
+    "last_seen": "2026-01-13T14:47:08"
+  },
+  "8e13c419a07e333cf6457df8ec6c9c75": {
+    "pattern_id": "8e13c419a07e333cf6457df8ec6c9c75",
+    "error_name": "md5_Font.php_line528_8e13c4",
+    "signature": "md5() /data/project/kmproject/application/library/PHPExcel/Style/Font.php:528\ngetHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:637\ngetHashCode() /data/project/kmproject/application/library/PHPExcel.php:901\ngetCellXfByHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:425\napplyFromArray() /data/project/kmproject/application/library/PHPExcel/Style/Alignment.php:215\nsetHorizontal() /data/project/kmproject/application/library/Comm/Tools.php:2417\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Qtadmin/controllers/Order.php:350\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:11.924663",
+    "total_occurrences": 1,
+    "first_seen": "2026-01-13T14:47:11",
+    "last_seen": "2026-01-13T14:47:11"
+  },
+  "eea70765e848c3c20e4db1219177ee97": {
+    "pattern_id": "eea70765e848c3c20e4db1219177ee97",
+    "error_name": "query_Db.php_line72_eea707",
+    "signature": "query() /data/project/kmproject/application/library/Comm/Db.php:72\nquery() /data/project/kmproject/application/library/Comm/Db.php:99\ngetAll() /data/project/kmproject/application/library/Abstract/M.php:983\nfindAll() /data/project/kmproject/application/models/Business/Order/OrderBusiness.php:712\ngetOrderListByQt() /data/project/kmproject/application/modules/Qtadminwap/controllers/Order.php:94\ndetailsAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:11.944767",
+    "total_occurrences": 2,
+    "first_seen": "2026-01-14T10:13:58",
+    "last_seen": "2026-01-14T10:16:39"
+  },
+  "4e1e43fb1f6ec0ad41a029d7987aeb34": {
+    "pattern_id": "4e1e43fb1f6ec0ad41a029d7987aeb34",
+    "error_name": "ob_end_flush_index.php_line27_4e1e43",
+    "signature": "ob_end_flush() /data/project/kmproject/index.php:27",
+    "created_at": "2026-03-09T08:59:11.963717",
+    "total_occurrences": 2,
+    "first_seen": "2026-01-20T09:12:01",
+    "last_seen": "2026-01-29T09:59:26"
+  },
+  "a0a1e18d06a11d20a34f51f04516bed8": {
+    "pattern_id": "a0a1e18d06a11d20a34f51f04516bed8",
+    "error_name": "__call_MessageBusiness.php_line79_a0a1e1",
+    "signature": "__call() /data/project/kmproject/application/models/Business/Messages/MessageBusiness.php:79\ncall() /data/project/kmproject/application/models/Business/Messages/MessageBusiness.php:128\n__call() /data/project/kmproject/application/models/Business/Sms/ShortMessageBusiness.php:22\ngetBalance() /data/project/kmproject/application/modules/Admin/controllers/Sms.php:429\nsmsPriceAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:11.982648",
+    "total_occurrences": 2,
+    "first_seen": "2026-01-20T10:41:24",
+    "last_seen": "2026-01-20T14:11:31"
+  },
+  "23c3d5bda8c1cc9330e901d23301f940": {
+    "pattern_id": "23c3d5bda8c1cc9330e901d23301f940",
+    "error_name": "preg_match_Cell.php_line550_23c3d5",
+    "signature": "preg_match() /data/project/kmproject/application/library/PHPExcel/Cell.php:550\ncoordinateFromString() /data/project/kmproject/application/library/PHPExcel/Worksheet.php:1227\n_createNewCell() /data/project/kmproject/application/library/PHPExcel/Worksheet.php:1186\ngetCell() /data/project/kmproject/application/library/PHPExcel/Worksheet.php:1095\nsetCellValue() /data/project/kmproject/application/library/Comm/Tools.php:2416\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Qtadmin/controllers/Order.php:350\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:12.001944",
+    "total_occurrences": 1,
+    "first_seen": "2026-01-21T10:20:07",
+    "last_seen": "2026-01-21T10:20:07"
+  },
+  "62e5606a5de7048d6d4343ed81b51933": {
+    "pattern_id": "62e5606a5de7048d6d4343ed81b51933",
+    "error_name": "pack_Worksheet.php_line824_62e560",
+    "signature": "pack() /data/project/kmproject/application/library/PHPExcel/Writer/Excel5/Worksheet.php:824\n_writeBlank() /data/project/kmproject/application/library/PHPExcel/Writer/Excel5/Worksheet.php:448\nclose() /data/project/kmproject/application/library/PHPExcel/Writer/Excel5.php:187\nsave() /data/project/kmproject/application/library/Comm/Tools.php:2450\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Admin/controllers/Order.php:641\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:12.020467",
+    "total_occurrences": 1,
+    "first_seen": "2026-01-23T22:53:53",
+    "last_seen": "2026-01-23T22:53:53"
+  },
+  "1ccfcd0757d28522c9e8fb3de6a23402": {
+    "pattern_id": "1ccfcd0757d28522c9e8fb3de6a23402",
+    "error_name": "applyFromArray_Style.php_line477_1ccfcd",
+    "signature": "applyFromArray() /data/project/kmproject/application/library/PHPExcel/Style.php:477\napplyFromArray() /data/project/kmproject/application/library/PHPExcel/Style.php:423\napplyFromArray() /data/project/kmproject/application/library/PHPExcel/Style/Alignment.php:215\nsetHorizontal() /data/project/kmproject/application/library/Comm/Tools.php:2417\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Qtadmin/controllers/Order.php:350\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:12.040424",
+    "total_occurrences": 1,
+    "first_seen": "2026-01-24T08:06:15",
+    "last_seen": "2026-01-24T08:06:15"
+  },
+  "aedbb5165b3de200d156e8820f41b5ce": {
+    "pattern_id": "aedbb5165b3de200d156e8820f41b5ce",
+    "error_name": "md5_Color.php_line425_aedbb5",
+    "signature": "md5() /data/project/kmproject/application/library/PHPExcel/Style/Color.php:425\ngetHashCode() /data/project/kmproject/application/library/PHPExcel/Style/Fill.php:315\ngetHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:636\ngetHashCode() /data/project/kmproject/application/library/PHPExcel.php:901\ngetCellXfByHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:425\napplyFromArray() /data/project/kmproject/application/library/PHPExcel/Style/Alignment.php:215\nsetHorizontal() /data/project/kmproject/application/library/Comm/Tools.php:2417\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Qtadmin/controllers/Order.php:350\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:12.060962",
+    "total_occurrences": 1,
+    "first_seen": "2026-01-24T08:06:33",
+    "last_seen": "2026-01-24T08:06:33"
+  },
+  "035d5cc21269c852dabcc4f4ca14ea8d": {
+    "pattern_id": "035d5cc21269c852dabcc4f4ca14ea8d",
+    "error_name": "get_object_vars_Supervisor.php_line123_035d5c",
+    "signature": "get_object_vars() /data/project/kmproject/application/library/PHPExcel/Style/Supervisor.php:123\n__clone() unknown:0\n???() /data/project/kmproject/application/library/PHPExcel/Style/Supervisor.php:126\n__clone() unknown:0\n???() /data/project/kmproject/application/library/PHPExcel/Style/Supervisor.php:126\n__clone() unknown:0\n???() /data/project/kmproject/application/library/PHPExcel/Style/Supervisor.php:126\n__clone() unknown:0\n???() /data/project/kmproject/application/library/PHPExcel/Style.php:422\napplyFromArray() /data/project/kmproject/application/library/PHPExcel/Style/Alignment.php:215\nsetHorizontal() /data/project/kmproject/application/library/Comm/Tools.php:2417\nexportPublic() /data/project/kmproject/application/modules/Admin/controllers/Customreport.php:148\nadMaterialReportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:12.080513",
+    "total_occurrences": 1,
+    "first_seen": "2026-01-27T14:10:58",
+    "last_seen": "2026-01-27T14:10:58"
+  },
+  "70f1fa886afe8a9d6d5b60f85ae431af": {
+    "pattern_id": "70f1fa886afe8a9d6d5b60f85ae431af",
+    "error_name": "md5_Border.php_line290_70f1fa",
+    "signature": "md5() /data/project/kmproject/application/library/PHPExcel/Style/Border.php:290\ngetHashCode() /data/project/kmproject/application/library/PHPExcel/Style/Borders.php:416\ngetHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:638\ngetHashCode() /data/project/kmproject/application/library/PHPExcel.php:901\ngetCellXfByHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:425\napplyFromArray() /data/project/kmproject/application/library/PHPExcel/Style/Alignment.php:215\nsetHorizontal() /data/project/kmproject/application/library/Comm/Tools.php:2417\nexportPublic() /data/project/kmproject/application/modules/Admin/controllers/Customreport.php:148\nadMaterialReportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:12.101757",
+    "total_occurrences": 1,
+    "first_seen": "2026-01-27T14:17:27",
+    "last_seen": "2026-01-27T14:17:27"
+  },
+  "73467960980a5fd5dcd4dd237414ccd6": {
+    "pattern_id": "73467960980a5fd5dcd4dd237414ccd6",
+    "error_name": "getRowDimension_Worksheet.php_line1234_734679",
+    "signature": "getRowDimension() /data/project/kmproject/application/library/PHPExcel/Worksheet.php:1234\n_createNewCell() /data/project/kmproject/application/library/PHPExcel/Worksheet.php:1186\ngetCell() /data/project/kmproject/application/library/PHPExcel/Worksheet.php:1095\nsetCellValue() /data/project/kmproject/application/library/Comm/Tools.php:2416\nexportPublic() /data/project/kmproject/application/modules/Admin/controllers/Customreport.php:148\nadMaterialReportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:12.122301",
+    "total_occurrences": 1,
+    "first_seen": "2026-01-27T14:17:31",
+    "last_seen": "2026-01-27T14:17:31"
+  },
+  "f53bdcdf111259263f16e8cb9d4183bb": {
+    "pattern_id": "f53bdcdf111259263f16e8cb9d4183bb",
+    "error_name": "curl_exec_Tools.php_line1484_f53bdc",
+    "signature": "curl_exec() /data/project/kmproject/application/library/Comm/Tools.php:1484\ncurl() /data/project/kmproject/application/modules/Api/controllers/Api.php:1908\nksCallBackAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:12.142761",
+    "total_occurrences": 1,
+    "first_seen": "2026-01-27T16:00:57",
+    "last_seen": "2026-01-27T16:00:57"
+  },
+  "5905bfb4617f13fb928ef0637a05bb12": {
+    "pattern_id": "5905bfb4617f13fb928ef0637a05bb12",
+    "error_name": "stripos_Db.php_line214_5905bf",
+    "signature": "stripos() /data/project/kmproject/application/library/Comm/Db.php:214\nfilterDangerousContent() /data/project/kmproject/application/library/Abstract/M.php:1898\nescape() /data/project/kmproject/application/library/Abstract/M.php:448\n_where() /data/project/kmproject/application/library/Abstract/M.php:408\nwhere() /data/project/kmproject/application/modules/Api/controllers/Api.php:758\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:12.166294",
+    "total_occurrences": 3,
+    "first_seen": "2026-01-28T03:25:42",
+    "last_seen": "2026-01-28T03:38:04"
+  },
+  "7a0199ca5c143b4970ea5158c14126c1": {
+    "pattern_id": "7a0199ca5c143b4970ea5158c14126c1",
+    "error_name": "real_escape_string_Db.php_line181_7a0199",
+    "signature": "real_escape_string() /data/project/kmproject/application/library/Comm/Db.php:181\nescape_str() /data/project/kmproject/application/library/Abstract/M.php:1902\nescape() /data/project/kmproject/application/library/Abstract/M.php:476\n_where() /data/project/kmproject/application/library/Abstract/M.php:408\nwhere() /data/project/kmproject/application/modules/Api/controllers/Api.php:758\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:12.188840",
+    "total_occurrences": 1,
+    "first_seen": "2026-01-28T03:26:16",
+    "last_seen": "2026-01-28T03:26:16"
+  },
+  "bfe32d3bac288e61a507c866932192c3": {
+    "pattern_id": "bfe32d3bac288e61a507c866932192c3",
+    "error_name": "real_escape_string_Db.php_line181_bfe32d",
+    "signature": "real_escape_string() /data/project/kmproject/application/library/Comm/Db.php:181\nescape_str() /data/project/kmproject/application/library/Abstract/M.php:1902\nescape() /data/project/kmproject/application/library/Abstract/M.php:478\n_where() /data/project/kmproject/application/library/Abstract/M.php:408\nwhere() /data/project/kmproject/application/modules/Api/controllers/Api.php:758\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:12.211723",
+    "total_occurrences": 1,
+    "first_seen": "2026-01-28T03:26:49",
+    "last_seen": "2026-01-28T03:26:49"
+  },
+  "1d0eb7f64142af2d3b71917ef73ecbe2": {
+    "pattern_id": "1d0eb7f64142af2d3b71917ef73ecbe2",
+    "error_name": "thisModules_AppAdapter.php_line22_1d0eb7",
+    "signature": "thisModules() /data/project/kmproject/application/library/Comm/AppAdapter.php:22\ngetModules() /data/project/kmproject/application/library/Comm/AppAdapter.php:303\nisAdminModules() /data/project/kmproject/application/library/Comm/Db.php:73\nquery() /data/project/kmproject/application/library/Comm/Db.php:99\ngetAll() /data/project/kmproject/application/library/Abstract/M.php:983\nfindAll() /data/project/kmproject/application/library/Abstract/M.php:999\nfindOne() /data/project/kmproject/application/modules/Api/controllers/Api.php:758\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:12.233538",
+    "total_occurrences": 1,
+    "first_seen": "2026-01-28T03:26:59",
+    "last_seen": "2026-01-28T03:26:59"
+  },
+  "bd2572f9e7260e57cfaa33ad28b6ab87": {
+    "pattern_id": "bd2572f9e7260e57cfaa33ad28b6ab87",
+    "error_name": "escape_str_M.php_line1899_bd2572",
+    "signature": "escape_str() /data/project/kmproject/application/library/Abstract/M.php:1899\nescape() /data/project/kmproject/application/library/Abstract/M.php:448\n_where() /data/project/kmproject/application/library/Abstract/M.php:408\nwhere() /data/project/kmproject/application/modules/Api/controllers/Api.php:758\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:12.255462",
+    "total_occurrences": 2,
+    "first_seen": "2026-01-28T03:27:21",
+    "last_seen": "2026-01-28T03:33:48"
+  },
+  "4039e42873602efe57c73872b8e670e9": {
+    "pattern_id": "4039e42873602efe57c73872b8e670e9",
+    "error_name": "microtime_Db.php_line82_4039e4",
+    "signature": "microtime() /data/project/kmproject/application/library/Comm/Db.php:82\nquery() /data/project/kmproject/application/library/Comm/Db.php:99\ngetAll() /data/project/kmproject/application/library/Abstract/M.php:983\nfindAll() /data/project/kmproject/application/library/Abstract/M.php:999\nfindOne() /data/project/kmproject/application/modules/Api/controllers/Api.php:758\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:12.280232",
+    "total_occurrences": 1,
+    "first_seen": "2026-01-28T03:28:39",
+    "last_seen": "2026-01-28T03:28:39"
+  },
+  "1ba8fe981dcd71d82bc74e492c94e628": {
+    "pattern_id": "1ba8fe981dcd71d82bc74e492c94e628",
+    "error_name": "filterDangerousContent_Db.php_line179_1ba8fe",
+    "signature": "filterDangerousContent() /data/project/kmproject/application/library/Comm/Db.php:179\nescape_str() /data/project/kmproject/application/library/Abstract/M.php:1902\nescape() /data/project/kmproject/application/library/Abstract/M.php:478\n_where() /data/project/kmproject/application/library/Abstract/M.php:408\nwhere() /data/project/kmproject/application/modules/Api/controllers/Api.php:758\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:12.303436",
+    "total_occurrences": 1,
+    "first_seen": "2026-01-28T03:29:33",
+    "last_seen": "2026-01-28T03:29:33"
+  },
+  "06359d72f8edc00eaace3e9581e7c9f9": {
+    "pattern_id": "06359d72f8edc00eaace3e9581e7c9f9",
+    "error_name": "preg_match_M.php_line1806_06359d",
+    "signature": "preg_match() /data/project/kmproject/application/library/Abstract/M.php:1806\n_has_operator() /data/project/kmproject/application/library/Abstract/M.php:483\n_where() /data/project/kmproject/application/library/Abstract/M.php:408\nwhere() /data/project/kmproject/application/modules/Api/controllers/Api.php:758\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:12.326078",
+    "total_occurrences": 2,
+    "first_seen": "2026-01-28T03:29:51",
+    "last_seen": "2026-01-28T03:32:49"
+  },
+  "990a25fa95b7e43d9505926f97fe61a6": {
+    "pattern_id": "990a25fa95b7e43d9505926f97fe61a6",
+    "error_name": "_protect_identifiers_M.php_line472_990a25",
+    "signature": "_protect_identifiers() /data/project/kmproject/application/library/Abstract/M.php:472\n_where() /data/project/kmproject/application/library/Abstract/M.php:408\nwhere() /data/project/kmproject/application/modules/Api/controllers/Api.php:758\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:12.350425",
+    "total_occurrences": 2,
+    "first_seen": "2026-01-28T03:31:22",
+    "last_seen": "2026-01-28T03:36:58"
+  },
+  "1f518d5ed8216a678d4dabf8b9ed611f": {
+    "pattern_id": "1f518d5ed8216a678d4dabf8b9ed611f",
+    "error_name": "_has_operator_M.php_line483_1f518d",
+    "signature": "_has_operator() /data/project/kmproject/application/library/Abstract/M.php:483\n_where() /data/project/kmproject/application/library/Abstract/M.php:408\nwhere() /data/project/kmproject/application/modules/Api/controllers/Api.php:758\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:12.375591",
+    "total_occurrences": 1,
+    "first_seen": "2026-01-28T03:32:08",
+    "last_seen": "2026-01-28T03:32:08"
+  },
+  "e2e659e59a0fa2ab1e31017fccbfe593": {
+    "pattern_id": "e2e659e59a0fa2ab1e31017fccbfe593",
+    "error_name": "stripos_Db.php_line214_e2e659",
+    "signature": "stripos() /data/project/kmproject/application/library/Comm/Db.php:214\nfilterDangerousContent() /data/project/kmproject/application/library/Comm/Db.php:179\nescape_str() /data/project/kmproject/application/library/Abstract/M.php:1899\nescape() /data/project/kmproject/application/library/Abstract/M.php:448\n_where() /data/project/kmproject/application/library/Abstract/M.php:408\nwhere() /data/project/kmproject/application/modules/Api/controllers/Api.php:758\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:12.401060",
+    "total_occurrences": 1,
+    "first_seen": "2026-01-28T03:33:44",
+    "last_seen": "2026-01-28T03:33:44"
+  },
+  "7d866f8e6b6b604850560d5717ee06f8": {
+    "pattern_id": "7d866f8e6b6b604850560d5717ee06f8",
+    "error_name": "error_7d866f8e_7d866f",
+    "signature": "{closure}() /data/project/kmproject/application/library/Comm/Db.php:105\narray_walk_recursive() /data/project/kmproject/application/library/Comm/Db.php:105\ngetAll() /data/project/kmproject/application/library/Abstract/M.php:983\nfindAll() /data/project/kmproject/application/library/Abstract/M.php:999\nfindOne() /data/project/kmproject/application/modules/Api/controllers/Api.php:758\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:12.423279",
+    "total_occurrences": 1,
+    "first_seen": "2026-01-28T03:34:26",
+    "last_seen": "2026-01-28T03:34:26"
+  },
+  "398765e591154cf9e5f0e1b19df1aaed": {
+    "pattern_id": "398765e591154cf9e5f0e1b19df1aaed",
+    "error_name": "T_M.php_line1154_398765",
+    "signature": "T() /data/project/kmproject/application/library/Abstract/M.php:1154\ninsert() /data/project/kmproject/application/modules/Api/controllers/Api.php:776\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:12.455498",
+    "total_occurrences": 1,
+    "first_seen": "2026-01-28T03:37:39",
+    "last_seen": "2026-01-28T03:37:39"
+  },
+  "64c70284f3ee875ff91bb2619a8840c5": {
+    "pattern_id": "64c70284f3ee875ff91bb2619a8840c5",
+    "error_name": "escape_M.php_line448_64c702",
+    "signature": "escape() /data/project/kmproject/application/library/Abstract/M.php:448\n_where() /data/project/kmproject/application/library/Abstract/M.php:408\nwhere() /data/project/kmproject/application/modules/Api/controllers/Api.php:758\nsendCarAttrAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:12.480045",
+    "total_occurrences": 1,
+    "first_seen": "2026-01-28T03:38:30",
+    "last_seen": "2026-01-28T03:38:30"
+  },
+  "38648819abc4c3a540cec4287c71b563": {
+    "pattern_id": "38648819abc4c3a540cec4287c71b563",
+    "error_name": "error_38648819_386488",
+    "signature": "???() /data/project/kmproject/application/library/PHPExcel/Style.php:422\napplyFromArray() /data/project/kmproject/application/library/PHPExcel/Style/Alignment.php:215\nsetHorizontal() /data/project/kmproject/application/library/Comm/Tools.php:2417\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Admin/controllers/Order.php:641\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:12.505250",
+    "total_occurrences": 1,
+    "first_seen": "2026-01-29T00:30:10",
+    "last_seen": "2026-01-29T00:30:10"
+  },
+  "8110016298a54890a548aacb84e1965d": {
+    "pattern_id": "8110016298a54890a548aacb84e1965d",
+    "error_name": "md5_NumberFormat.php_line368_811001",
+    "signature": "md5() /data/project/kmproject/application/library/PHPExcel/Style/NumberFormat.php:368\ngetHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:640\ngetHashCode() /data/project/kmproject/application/library/PHPExcel.php:901\ngetCellXfByHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:425\napplyFromArray() /data/project/kmproject/application/library/PHPExcel/Style/Alignment.php:215\nsetHorizontal() /data/project/kmproject/application/library/Comm/Tools.php:2417\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Admin/controllers/Order.php:641\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:12.528376",
+    "total_occurrences": 1,
+    "first_seen": "2026-01-29T00:30:34",
+    "last_seen": "2026-01-29T00:30:34"
+  },
+  "a090dc5be26019d7d33638294cc14b7f": {
+    "pattern_id": "a090dc5be26019d7d33638294cc14b7f",
+    "error_name": "setValue_Worksheet.php_line1095_a090dc",
+    "signature": "setValue() /data/project/kmproject/application/library/PHPExcel/Worksheet.php:1095\nsetCellValue() /data/project/kmproject/application/library/Comm/Tools.php:2416\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Admin/controllers/Order.php:641\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:12.549746",
+    "total_occurrences": 1,
+    "first_seen": "2026-01-29T17:47:22",
+    "last_seen": "2026-01-29T17:47:22"
+  },
+  "4b0a3ca001b957d405c50bf9f994e628": {
+    "pattern_id": "4b0a3ca001b957d405c50bf9f994e628",
+    "error_name": "md5_Color.php_line425_4b0a3c",
+    "signature": "md5() /data/project/kmproject/application/library/PHPExcel/Style/Color.php:425\ngetHashCode() /data/project/kmproject/application/library/PHPExcel/Style/Border.php:289\ngetHashCode() /data/project/kmproject/application/library/PHPExcel/Style/Borders.php:417\ngetHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:638\ngetHashCode() /data/project/kmproject/application/library/PHPExcel.php:901\ngetCellXfByHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:425\napplyFromArray() /data/project/kmproject/application/library/PHPExcel/Style/Alignment.php:215\nsetHorizontal() /data/project/kmproject/application/library/Comm/Tools.php:2417\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Admin/controllers/Order.php:641\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:12.570822",
+    "total_occurrences": 1,
+    "first_seen": "2026-01-29T17:47:32",
+    "last_seen": "2026-01-29T17:47:32"
+  },
+  "2f680e6b5929c04f6d3afe7efeba1316": {
+    "pattern_id": "2f680e6b5929c04f6d3afe7efeba1316",
+    "error_name": "getHashCode_Style.php_line639_2f680e",
+    "signature": "getHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:639\ngetHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:425\napplyFromArray() /data/project/kmproject/application/library/PHPExcel/Style/Alignment.php:215\nsetHorizontal() /data/project/kmproject/application/library/Comm/Tools.php:2417\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Admin/controllers/Order.php:641\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:12.593612",
+    "total_occurrences": 1,
+    "first_seen": "2026-01-30T09:17:10",
+    "last_seen": "2026-01-30T09:17:10"
+  },
+  "e9f538882768817fef3f6968f6b81e45": {
+    "pattern_id": "e9f538882768817fef3f6968f6b81e45",
+    "error_name": "md5_Alignment.php_line408_e9f538",
+    "signature": "md5() /data/project/kmproject/application/library/PHPExcel/Style/Alignment.php:408\ngetHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:639\ngetHashCode() /data/project/kmproject/application/library/PHPExcel.php:901\ngetCellXfByHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:425\napplyFromArray() /data/project/kmproject/application/library/PHPExcel/Style/Alignment.php:215\nsetHorizontal() /data/project/kmproject/application/library/Comm/Tools.php:2417\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Admin/controllers/Order.php:641\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:12.615401",
+    "total_occurrences": 1,
+    "first_seen": "2026-01-31T11:01:16",
+    "last_seen": "2026-01-31T11:01:16"
+  },
+  "8eedf682a968e8e627edf54a5a841cd7": {
+    "pattern_id": "8eedf682a968e8e627edf54a5a841cd7",
+    "error_name": "bindValue_Cell.php_line218_8eedf6",
+    "signature": "bindValue() /data/project/kmproject/application/library/PHPExcel/Cell.php:218\nsetValue() /data/project/kmproject/application/library/PHPExcel/Worksheet.php:1095\nsetCellValue() /data/project/kmproject/application/library/Comm/Tools.php:2416\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Admin/controllers/Order.php:641\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:12.637857",
+    "total_occurrences": 1,
+    "first_seen": "2026-01-31T11:01:17",
+    "last_seen": "2026-01-31T11:01:17"
+  },
+  "4c9c2cf7f369016351dcba2378f24b23": {
+    "pattern_id": "4c9c2cf7f369016351dcba2378f24b23",
+    "error_name": "getHashCode_Borders.php_line417_4c9c2c",
+    "signature": "getHashCode() /data/project/kmproject/application/library/PHPExcel/Style/Borders.php:417\ngetHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:638\ngetHashCode() /data/project/kmproject/application/library/PHPExcel.php:901\ngetCellXfByHashCode() /data/project/kmproject/application/library/PHPExcel/Style.php:425\napplyFromArray() /data/project/kmproject/application/library/PHPExcel/Style/Alignment.php:215\nsetHorizontal() /data/project/kmproject/application/library/Comm/Tools.php:2417\nexportPublic() /data/project/kmproject/application/models/Business/Order/OrderComBusiness.php:80\nexportData() /data/project/kmproject/application/modules/Admin/controllers/Order.php:641\nexportAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:59:12.661426",
+    "total_occurrences": 1,
+    "first_seen": "2026-01-31T11:01:20",
+    "last_seen": "2026-01-31T11:01:20"
+  },
+  "171a8f1b457604617b0a3b787d2feba8": {
+    "pattern_id": "171a8f1b457604617b0a3b787d2feba8",
+    "error_name": "curl_exec_common.php_line86_171a8f",
+    "signature": "curl_exec() /data/project/crm-think-admin/app/common.php:86\ncurl() /data/project/crm-think-admin/app/common/service/BrandService.php:46\ngetList() /data/project/crm-think-admin/app/common/service/BrandService.php:58\ngetCacheAll() /data/project/crm-think-admin/app/miapp/controller/Brand.php:29\nall() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Container.php:343\ninvokeArgs() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Container.php:343\ninvokeReflectMethod() /data/project/crm-think-admin/vendor/topthink/framework/src/think/route/dispatch/Controller.php:110\nthink\\route\\dispatch\\{closure}() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Pipeline.php:59\nthink\\{closure}() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Pipeline.php:66\nthen() /data/project/crm-think-admin/vendor/topthink/framework/src/think/route/dispatch/Controller.php:113\nexec() /data/project/crm-think-admin/vendor/topthink/framework/src/think/route/Dispatch.php:89\nrun() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Route.php:772\nthink\\{closure}() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Pipeline.php:59\nthink\\{closure}() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Pipeline.php:66\nthen() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Route.php:773\ndispatch() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Http.php:216\ndispatchToRoute() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Http.php:206\nthink\\{closure}() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Pipeline.php:59\nthink\\{closure}() /data/project/crm-think-admin/vendor/topthink/think-multi-app/src/MultiApp.php:71\nthink\\app\\{closure}() /data/project/crm-think-admin/vendor/topthink/framework/src/think/Pipeline.php:59",
+    "created_at": "2026-03-09T08:59:12.683766",
+    "total_occurrences": 1,
+    "first_seen": "2026-02-02T14:05:33",
+    "last_seen": "2026-02-02T14:05:33"
+  }
+}

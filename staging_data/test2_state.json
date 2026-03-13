@@ -1,0 +1,9 @@
+{
+  "/app/logs/test2": {
+    "last_processed_byte": 16387,
+    "last_processed_line": 190,
+    "last_processed_timestamp": "16-Jan-2026 12:22:12",
+    "total_entries_processed": 25,
+    "updated_at": "2026-03-09T09:13:53.149287"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "3787332c8a7626f9adb63cdc21f6d878": {
+    "pattern_id": "3787332c8a7626f9adb63cdc21f6d878",
+    "error_name": "curl_exec_Http.php_line131_378733",
+    "signature": "curl_exec() /data/project/kmproject/application/library/Util/Http.php:131\ncurl() /data/project/kmproject/application/models/Server/Business/Tt/TtBusiness.php:26\ngetTtOpenIdInfo() /data/project/kmproject/application/modules/Qtmiapp/controllers/Toutiao.php:15\nttLoginAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:58:49.367678",
+    "total_occurrences": 2,
+    "first_seen": "2025-11-19T11:34:02",
+    "last_seen": "2025-11-19T11:43:48"
+  },
+  "053935db05621192acf4ed2cd2a80d38": {
+    "pattern_id": "053935db05621192acf4ed2cd2a80d38",
+    "error_name": "file_put_contents_smarty_internal_write_file.php_line42_053935",
+    "signature": "file_put_contents() /data/project/kmproject/thirdpart/Smarty/sysplugins/smarty_internal_write_file.php:42\nwriteFile() /data/project/kmproject/thirdpart/Smarty/sysplugins/smarty_internal_cacheresource_file.php:102\nwriteCachedContent() /data/project/kmproject/thirdpart/Smarty/sysplugins/smarty_cacheresource.php:367\nwrite() /data/project/kmproject/thirdpart/Smarty/sysplugins/smarty_internal_template.php:230\nwriteCachedContent() /data/project/kmproject/thirdpart/Smarty/sysplugins/smarty_internal_templatebase.php:259\nfetch() /data/project/kmproject/application/library/Comm/SmartyAdapter.php:199\ndisplay() /data/project/kmproject/application/library/Abstract/C.php:342\nlayout() /data/project/kmproject/application/modules/Lzweb/controllers/Index.php:102\nindexAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:58:49.374156",
+    "total_occurrences": 3,
+    "first_seen": "2025-11-19T12:22:12",
+    "last_seen": "2025-11-21T12:22:12"
+  },
+  "b6531e4c720876c54dd4fc7167e846dc": {
+    "pattern_id": "b6531e4c720876c54dd4fc7167e846dc",
+    "error_name": "curl_exec_OrderServices.php_line382_b6531e",
+    "signature": "curl_exec() /data/project/kmproject/application/models/Server/Services/Order/OrderServices.php:382\napiSendOrder() /data/project/kmproject/application/models/Server/Business/Order/OrderBusiness.php:211\nsendOrderApi() /data/project/kmproject/application/modules/Qtmiapp/controllers/Chezhan.php:572\nsendOrderApiAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:58:49.380889",
+    "total_occurrences": 1,
+    "first_seen": "2025-11-19T12:26:26",
+    "last_seen": "2025-11-19T12:26:26"
+  },
+  "dd62c675d987e0ad87dd10507e1be9cf": {
+    "pattern_id": "dd62c675d987e0ad87dd10507e1be9cf",
+    "error_name": "curl_exec_Http.php_line131_dd62c6",
+    "signature": "curl_exec() /data/project/kmproject/application/library/Util/Http.php:131\ngetTtOpenIdInfo() /data/project/kmproject/application/modules/Qtmiapp/controllers/Toutiao.php:15\nttLoginAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:58:49.388390",
+    "total_occurrences": 13,
+    "first_seen": "2025-11-19T12:27:46",
+    "last_seen": "2025-12-31T13:48:46"
+  },
+  "46a889028297fc90b99ae946df84a5b3": {
+    "pattern_id": "46a889028297fc90b99ae946df84a5b3",
+    "error_name": "file_put_contents_smarty_internal_write_file.php_line42_46a889",
+    "signature": "file_put_contents() /data/project/kmproject/thirdpart/Smarty/sysplugins/smarty_internal_write_file.php:42\nwriteCachedContent() /data/project/kmproject/thirdpart/Smarty/sysplugins/smarty_cacheresource.php:367\nwrite() /data/project/kmproject/thirdpart/Smarty/sysplugins/smarty_internal_template.php:230\nwriteCachedContent() /data/project/kmproject/thirdpart/Smarty/sysplugins/smarty_internal_templatebase.php:259\nfetch() /data/project/kmproject/application/library/Comm/SmartyAdapter.php:199\ndisplay() /data/project/kmproject/application/library/Abstract/C.php:342\nlayout() /data/project/kmproject/application/modules/Lzweb/controllers/Index.php:102\nindexAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:58:49.394396",
+    "total_occurrences": 1,
+    "first_seen": "2025-11-19T12:22:12",
+    "last_seen": "2025-11-19T12:22:12"
+  },
+  "2bc1bbf56494ec8844fadd7eece24e7f": {
+    "pattern_id": "2bc1bbf56494ec8844fadd7eece24e7f",
+    "error_name": "file_put_contents_smarty_internal_write_file.php_line42_2bc1bb",
+    "signature": "file_put_contents() /data/project/kmproject/thirdpart/Smarty/sysplugins/smarty_internal_write_file.php:42\nwriteCachedContent() /data/project/kmproject/thirdpart/Smarty/sysplugins/smarty_cacheresource.php:367\nwrite() /data/project/kmproject/thirdpart/Smarty/sysplugins/smarty_internal_template.php:230\nwriteCachedContent() /data/project/kmproject/thirdpart/Smarty/sysplugins/smarty_internal_templatebase.php:259\nfetch() /data/project/kmproject/application/library/Comm/SmartyAdapter.php:199\ndisplay() /data/project/kmproject/application/library/Abstract/C.php:342\nlayout() /data/project/kmproject/application/modules/Lzweb/controllers/Index.php:102\nrun() /data/project/kmproject/index.php:25\nindexAction() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:58:49.401070",
+    "total_occurrences": 1,
+    "first_seen": "2025-11-22T12:22:12",
+    "last_seen": "2025-11-22T12:22:12"
+  },
+  "a9d8b993515a4f26c2f33a5782a3373c": {
+    "pattern_id": "a9d8b993515a4f26c2f33a5782a3373c",
+    "error_name": "file_put_contents_smarty_internal_write_file.php_line42_a9d8b9",
+    "signature": "file_put_contents() /data/project/kmproject/thirdpart/Smarty/sysplugins/smarty_internal_write_file.php:42\nwriteCachedContent() /data/project/kmproject/thirdpart/Smarty/sysplugins/smarty_cacheresource.php:367\nwrite() /data/project/kmproject/thirdpart/Smarty/sysplugins/smarty_internal_template.php:230\nwriteCachedContent() /data/project/kmproject/thirdpart/Smarty/sysplugins/smarty_internal_templatebase.php:259\nfetch() /data/project/kmproject/application/library/Comm/SmartyAdapter.php:199\ndisplay() /data/project/kmproject/application/library/Abstract/C.php:342\nlayout() /data/project/kmproject/application/modules/Lzweb/controllers/Index.php:102\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T08:58:49.407457",
+    "total_occurrences": 3,
+    "first_seen": "2025-11-01T12:22:12",
+    "last_seen": "2026-01-03T12:22:12"
+  },
+  "5072c8ba628eeacde643785e237288a2": {
+    "pattern_id": "5072c8ba628eeacde643785e237288a2",
+    "error_name": "file_put_contents_smarty_internal_write_file.php_line42_5072c8",
+    "signature": "file_put_contents() /data/project/kmproject/thirdpart/Smarty/sysplugins/smarty_internal_write_file.php:42",
+    "created_at": "2026-03-09T08:58:49.413297",
+    "total_occurrences": 1,
+    "first_seen": "2026-01-16T12:22:12",
+    "last_seen": "2026-01-16T12:22:12"
+  }
+}

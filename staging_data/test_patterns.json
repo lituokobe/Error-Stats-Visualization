@@ -1,0 +1,38 @@
+{
+  "3787332c8a7626f9adb63cdc21f6d878": {
+    "pattern_id": "3787332c8a7626f9adb63cdc21f6d878",
+    "error_name": "curl_exec_Http.php_line131_378733",
+    "signature": "curl_exec() /data/project/kmproject/application/library/Util/Http.php:131\ncurl() /data/project/kmproject/application/models/Server/Business/Tt/TtBusiness.php:26\ngetTtOpenIdInfo() /data/project/kmproject/application/modules/Qtmiapp/controllers/Toutiao.php:15\nttLoginAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T09:13:45.182597",
+    "total_occurrences": 29,
+    "first_seen": "2025-11-19T11:34:02",
+    "last_seen": "2025-11-19T13:02:00"
+  },
+  "053935db05621192acf4ed2cd2a80d38": {
+    "pattern_id": "053935db05621192acf4ed2cd2a80d38",
+    "error_name": "file_put_contents_smarty_internal_write_file.php_line42_053935",
+    "signature": "file_put_contents() /data/project/kmproject/thirdpart/Smarty/sysplugins/smarty_internal_write_file.php:42\nwriteFile() /data/project/kmproject/thirdpart/Smarty/sysplugins/smarty_internal_cacheresource_file.php:102\nwriteCachedContent() /data/project/kmproject/thirdpart/Smarty/sysplugins/smarty_cacheresource.php:367\nwrite() /data/project/kmproject/thirdpart/Smarty/sysplugins/smarty_internal_template.php:230\nwriteCachedContent() /data/project/kmproject/thirdpart/Smarty/sysplugins/smarty_internal_templatebase.php:259\nfetch() /data/project/kmproject/application/library/Comm/SmartyAdapter.php:199\ndisplay() /data/project/kmproject/application/library/Abstract/C.php:342\nlayout() /data/project/kmproject/application/modules/Lzweb/controllers/Index.php:102\nindexAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T09:13:45.188684",
+    "total_occurrences": 1,
+    "first_seen": "2025-11-19T12:22:12",
+    "last_seen": "2025-11-19T12:22:12"
+  },
+  "b6531e4c720876c54dd4fc7167e846dc": {
+    "pattern_id": "b6531e4c720876c54dd4fc7167e846dc",
+    "error_name": "curl_exec_OrderServices.php_line382_b6531e",
+    "signature": "curl_exec() /data/project/kmproject/application/models/Server/Services/Order/OrderServices.php:382\napiSendOrder() /data/project/kmproject/application/models/Server/Business/Order/OrderBusiness.php:211\nsendOrderApi() /data/project/kmproject/application/modules/Qtmiapp/controllers/Chezhan.php:572\nsendOrderApiAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T09:13:45.198633",
+    "total_occurrences": 1,
+    "first_seen": "2025-11-19T12:26:26",
+    "last_seen": "2025-11-19T12:26:26"
+  },
+  "6800420de63dc91622117e46d24f6c1d": {
+    "pattern_id": "6800420de63dc91622117e46d24f6c1d",
+    "error_name": "query_Db.php_line72_680042",
+    "signature": "query() /data/project/kmproject/application/library/Comm/Db.php:72\nquery() /data/project/kmproject/application/library/Comm/Db.php:99\ngetAll() /data/project/kmproject/application/library/Abstract/M.php:983\nfindAll() /data/project/kmproject/application/models/Business/Search/PreSearchBusiness.php:405\nsearchQa() /data/project/kmproject/application/models/Business/Search/PreSearchBusiness.php:132\ngetCarList() /data/project/kmproject/application/modules/Lzweb/controllers/Search.php:35\nlistAction() /data/project/kmproject/index.php:25\nrun() /data/project/kmproject/index.php:25",
+    "created_at": "2026-03-09T09:13:45.208420",
+    "total_occurrences": 3,
+    "first_seen": "2026-01-10T18:12:50",
+    "last_seen": "2026-01-10T18:12:50"
+  }
+}
